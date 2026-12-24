@@ -1,0 +1,50 @@
+[
+ {
+  "term": "Cramming",
+  "definition": "Putting charges on a phone bill that the customer did not authorize. Unwanted ringtone subscriptions were a common kind.",
+  "section": "bust",
+  "source_url": "https://www.ftc.gov/news-events/press-releases/2014/10/att-pay-80-million-ftc-consumer-refunds-mobile-cramming-case"
+ },
+ {
+  "term": "WAP billing",
+  "definition": "Charging a phone bill directly by reading the number from the device, so the customer never types it in.",
+  "section": "bust",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2013/08/jesta-digital-settles-ftc-complaint-it-crammed-charges-consumers-mobile-bills-through-scareware"
+ },
+ {
+  "term": "STOP",
+  "definition": "The word texted to a phone-paid service to cancel it. British complaints in 2008 included services that kept charging after getting one.",
+  "section": "bust",
+  "source_url": "https://mobilemarketingmagazine.com/phonepayplus-gets-tough-on-mobile-content-cowboys/"
+ },
+ {
+  "term": "Sweep",
+  "definition": "A coordinated check of websites by consumer authorities in many countries at once. The EU's 2008 sweep covered ringtone sites.",
+  "section": "bust",
+  "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_08_516/MEMO_08_516_EN.pdf"
+ },
+ {
+  "term": "Phantom vibration",
+  "definition": "Feeling a phone buzz when it hasn't. In a 2010 survey of US hospital staff, 68 percent had felt it.",
+  "section": "public",
+  "source_url": "https://www.bmj.com/content/341/bmj.c6914.long"
+ },
+ {
+  "term": "Phantom ringing",
+  "definition": "Hearing a phone ring when it hasn't.",
+  "section": "public",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677878"
+ },
+ {
+  "term": "Mosquito",
+  "definition": "A device that emits a pulsing tone of about 17 kHz to drive teenagers away from shops, and the ringtone that teenagers made of the idea.",
+  "section": "public",
+  "source_url": "https://www.npr.org/transcripts/5434687"
+ },
+ {
+  "term": "Telesymphony",
+  "definition": "Golan Levin's word for a concert played on the audience's own ringing phones.",
+  "section": "public",
+  "source_url": "https://flong.com/archive/storage/experience/telesymphony/index.html"
+ }
+]

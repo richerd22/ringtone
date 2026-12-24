@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Nokia tune",
+  "year": "1994",
+  "kind": "Monophonic",
+  "maker": "Nokia, from Francisco Tárrega",
+  "detail": "13 notes from Gran Vals (1902), first on the Nokia 2110.",
+  "source_url": "https://yle.fi/a/74-20117758"
+ },
+ {
+  "name": "Nokia tune, piano version",
+  "year": "2004",
+  "kind": "Recording",
+  "maker": "Nokia",
+  "detail": "A recorded piano version used on the Nokia 9500.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Nokia tune, marimba version",
+  "year": "2011",
+  "kind": "Default",
+  "maker": "Henry Daw for Nokia",
+  "detail": "A refresh that swapped folk guitar for marimba.",
+  "source_url": "https://www.henrydaw.com/nokia-2"
+ },
+ {
+  "name": "Nokia tune, dubstep edition",
+  "year": "2011",
+  "kind": "Novelty",
+  "maker": "Winner of Nokia's remake contest",
+  "detail": "Chosen from 6,238 entries.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Nokia SMS alert in Morse",
+  "year": "by 2000",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "Spells SMS in Morse code. A forum member described decoding it in November 2000.",
+  "source_url": "https://forums.anandtech.com/threads/secret-message-hidden-in-mobile-ring-tones.402397/post-624201"
+ },
+ {
+  "name": "Ascending",
+  "year": "by 2000",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "A message tone that spells CONNECTING PEOPLE in Morse, according to a user who read it off a wave editor.",
+  "source_url": "https://forums.anandtech.com/threads/secret-message-hidden-in-mobile-ring-tones.402397/post-624201"
+ },
+ {
+  "name": "Nokia 8800 ringtones",
+  "year": "2005",
+  "kind": "Default",
+  "maker": "Ryuichi Sakamoto",
+  "detail": "Ringtones and alerts commissioned for a luxury phone.",
+  "source_url": "https://www.gsmarena.com/nokia_8800_announced-news-117.php"
+ },
+ {
+  "name": "Nokia 8800 Sirocco ringtones",
+  "year": "2006",
+  "kind": "Default",
+  "maker": "Brian Eno",
+  "detail": "Music and ringtones composed for the special edition of the 8800.",
+  "source_url": "https://www.tek.no/nyheter/nyhet/i/0nX2rA/spesialversjon-av-8800-sirocco"
+ },
+ {
+  "name": "TaDa",
+  "year": "2000",
+  "kind": "Default",
+  "maker": "Nokia proposal to 3GPP",
+  "detail": "One of ten built-in sounds that a text message could trigger by number.",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf"
+ }
+]

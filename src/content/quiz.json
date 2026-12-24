@@ -1,0 +1,86 @@
+[
+ {
+  "q": "Before phones had bells, how did people signal the other end?",
+  "options": [
+   "They shouted",
+   "They thumped it with a pencil",
+   "They sent a telegram",
+   "They blew a whistle"
+  ],
+  "answer": 1,
+  "why": "It worked in a very quiet room, and it wrecked the telephone.",
+  "section": "bell"
+ },
+ {
+  "q": "What was the Nokia tune written for?",
+  "options": [
+   "Piano",
+   "Marimba",
+   "Solo guitar",
+   "A synthesizer"
+  ],
+  "answer": 2,
+  "why": "It is a scrap of Gran Vals, a guitar waltz by Francisco Tárrega.",
+  "section": "nokia"
+ },
+ {
+  "q": "What was the Crazy Frog sound originally an impression of?",
+  "options": [
+   "A two-stroke moped",
+   "A duck",
+   "A modem",
+   "A racing car"
+  ],
+  "answer": 0,
+  "why": "Daniel Malmedahl was imitating his friends' mopeds.",
+  "section": "frog"
+ },
+ {
+  "q": "What is the US songwriter and publisher royalty on one ringtone?",
+  "options": [
+   "2 cents",
+   "9.1 cents",
+   "24 cents",
+   "One dollar"
+  ],
+  "answer": 2,
+  "why": "A full song paid 9.1 cents when the ringtone rate was set.",
+  "section": "money"
+ },
+ {
+  "q": "What did Nokia's Ascending message tone spell in Morse code?",
+  "options": [
+   "HELLO",
+   "NOKIA",
+   "SMS SMS",
+   "CONNECTING PEOPLE"
+  ],
+  "answer": 3,
+  "why": "It was the company's advertising slogan.",
+  "section": "nokia"
+ },
+ {
+  "q": "Who hears a ringback tone?",
+  "options": [
+   "The person being called",
+   "The person calling",
+   "The operator",
+   "Everyone nearby"
+  ],
+  "answer": 1,
+  "why": "The buyer never hears the song they paid for.",
+  "section": "ringback"
+ },
+ {
+  "q": "What stopped Mahler's Ninth in New York in 2012?",
+  "options": [
+   "A fire alarm",
+   "A Nokia",
+   "An iPhone playing Marimba",
+   "A pager"
+  ],
+  "answer": 2,
+  "why": "It was an alarm, so silent mode did not help.",
+  "section": "public"
+ }
+]

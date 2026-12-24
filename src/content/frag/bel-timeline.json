@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1878-01-08",
+  "label": "Watson patents the buzzer-style call",
+  "detail": "A vibrating steel spring and an induction coil send a loud sound down the line. No bell involved.",
+  "source_url": "https://patents.google.com/patent/US199007A/en",
+  "era": "Bells"
+ },
+ {
+  "date": "1878-04-16",
+  "label": "Watson patents the crank-and-bell call",
+  "detail": "US patent 202,495 puts a hand-cranked generator and a polarized bell at each end of a telephone line.",
+  "source_url": "https://patents.google.com/patent/US202495",
+  "era": "Bells"
+ },
+ {
+  "date": "1956",
+  "label": "Bell Labs plans a trial of the tone ringer",
+  "detail": "About 300 customers on 100 lines around Crystal Lake, Illinois, are to try a transistorized musical tone in place of the bell.",
+  "source_url": "https://worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1956-03.pdf",
+  "era": "Bells"
+ },
+ {
+  "date": "1960",
+  "label": "Morris, Illinois, gets beeping phones",
+  "detail": "An electronic exchange too weak to ring a bell comes with phones that beep instead.",
+  "source_url": "https://time.com/archive/6830113/science-goodbye-ring-a-ling/",
+  "era": "Bells"
+ },
+ {
+  "date": "1996",
+  "label": "Phones that play tunes go on sale in Japan",
+  "detail": "Nokia's blog credits the NEC Digital Mova N103 Hyper, then the Digital Minimo D319, which let users put in a melody of their own.",
+  "source_url": "https://blogs.windows.com/devices/2012/05/26/5-things-you-might-not-have-known-about-music-on-mobile/",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-07",
+  "label": "A guidebook to keying in ringtones",
+  "detail": "The first of its kind in Japan, according to a Hitotsubashi University study, which says it reportedly sold a million copies.",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-07-13",
+  "label": "Time notices singing pagers and phones",
+  "detail": "The magazine lists Nokia 6100-series phones and a Philips pager that play well-known tunes.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-11",
+  "label": "J-Phone starts Sky Melody",
+  "detail": "Japanese subscribers phone an automated line, pick a tune and receive it as a short message.",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656",
+  "era": "First tones"
+ },
+ {
+  "date": "1999-07",
+  "label": "James Winsoar starts selling ringtones",
+  "detail": "A 23-year-old graduate in Nottingham, England, sells his own ringtones online, one customer at a time.",
+  "source_url": "https://wggc.yale.edu/sites/default/files/files/gopinath_ringtones_W%26C.pdf",
+  "era": "First tones"
+ }
+]

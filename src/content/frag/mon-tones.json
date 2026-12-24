@@ -1,0 +1,98 @@
+[
+ {
+  "name": "My Boo",
+  "year": "2004",
+  "kind": "Polyphonic",
+  "maker": "Usher and Alicia Keys",
+  "detail": "First No. 1 on Billboard's Hot Ringtones chart, with 97,000 sold in the week.",
+  "source_url": "https://www.sunjournal.com/?p=188878"
+ },
+ {
+  "name": "Halloween theme",
+  "year": "2004",
+  "kind": "Polyphonic",
+  "maker": "John Carpenter",
+  "detail": "The only top-five entry on the first Billboard ringtone chart that wasn't hip-hop.",
+  "source_url": "https://www.sunjournal.com/?p=188878"
+ },
+ {
+  "name": "Super Mario Bros. theme",
+  "year": "2007",
+  "kind": "Polyphonic",
+  "maker": "Koji Kondo",
+  "detail": "Had spent 162 weeks on Billboard's ringtone list by November 2007.",
+  "source_url": "https://www.npr.org/2007/11/27/16665659/what-makes-a-ringtone-popular"
+ },
+ {
+  "name": "The Pink Panther",
+  "year": "2007",
+  "kind": "Polyphonic",
+  "maker": "Henry Mancini",
+  "detail": "More than two years on Billboard's ringtone list by November 2007.",
+  "source_url": "https://www.npr.org/2007/11/27/16665659/what-makes-a-ringtone-popular"
+ },
+ {
+  "name": "Candy Shop",
+  "year": "2005",
+  "kind": "Recording",
+  "maker": "50 Cent featuring Olivia",
+  "detail": "No. 1 on Germany's first official ringtone chart, May 2005.",
+  "source_url": "https://www.esato.com/news/candy-shop-hits-sweet-spot-in-germanys-new-ringtone-chart-542"
+ },
+ {
+  "name": "I'm a Hustla",
+  "year": "2005",
+  "kind": "Recording",
+  "maker": "Cassidy / Sony BMG",
+  "detail": "A 25-second clip sold at $2.49 ahead of the album; half a million downloads in four months.",
+  "source_url": "https://money.cnn.com/2005/08/26/technology/techinvestor/tech_biz/index.htm"
+ },
+ {
+  "name": "Ridin'",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "Chamillionaire",
+  "detail": "One of the first four multi-platinum ringtones; 3.2 million sold in 2006 by one count.",
+  "source_url": "https://www.houstonpress.com/music/remember-when-ringtone-rap-ruled-the-world-7751438"
+ },
+ {
+  "name": "Laffy Taffy",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "D4L",
+  "detail": "One of the RIAA's first four multi-platinum ringtones, later certified at three million.",
+  "source_url": "https://hitsdailydouble.com/news&id=280451&title=RIAA-EXAMINES-DECADE-END-WINNERS"
+ },
+ {
+  "name": "All I Want for Christmas Is You",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "Mariah Carey",
+  "detail": "First seasonal ringtone certified by the RIAA; past 1.2 million sold by December 2007.",
+  "source_url": "https://sony.mediaroom.com/2007-12-13-Americas-Cellphones-are-Ringing-with-the-Seasonal-Sounds-of-Holiday-Ringtones-from-Sony-BMG-Music-Entertainments-Commercial-Music-Group"
+ },
+ {
+  "name": "Aiuta",
+  "year": "2007",
+  "kind": "Recording",
+  "maker": "GReeeeN",
+  "detail": "Mastertone of the Year at the Japan Gold Disc Awards, with two million downloads certified.",
+  "source_url": "https://www.riaj.or.jp/riaj/pdf/issue/industry/RIAJ2008E.pdf"
+ },
+ {
+  "name": "Lollipop",
+  "year": "2008",
+  "kind": "Recording",
+  "maker": "Lil Wayne featuring Static Major",
+  "detail": "Highest-certified US master ringtone of the 2000s, at five times platinum.",
+  "source_url": "https://hitsdailydouble.com/news&id=280451&title=RIAA-EXAMINES-DECADE-END-WINNERS"
+ },
+ {
+  "name": "Timbaland's original ringtones",
+  "year": "2005",
+  "kind": "Novelty",
+  "maker": "Timbaland / Zingy",
+  "detail": "Seven pieces written for phones, averaging about 20 seconds.",
+  "source_url": "https://www.taipeitimes.com/News/feat/archives/2005/07/09/2003262867"
+ }
+]

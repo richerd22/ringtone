@@ -1,0 +1,106 @@
+[
+ {
+  "name": "US songwriter and publisher royalty per ringtone",
+  "year": "2008",
+  "kind": "Royalty",
+  "figure": "24 cents",
+  "detail": "Set by the Copyright Royalty Board; a full song was 9.1 cents.",
+  "source_url": "https://docs.regulations.justia.com/entries/2009-01-26/E9-1443.pdf"
+ },
+ {
+  "name": "Ringtone royalties collected worldwide for songwriters",
+  "year": "2002",
+  "kind": "Royalty",
+  "figure": "$71 million",
+  "detail": "Research firm Baskerville; up 58 percent on 2001.",
+  "source_url": "https://rcrwireless.com/20030115/archived-articles/music-groups-pulled-in-71m-from-ring-tones-in-02"
+ },
+ {
+  "name": "JASRAC ringtone royalties, Japan",
+  "year": "2002-03",
+  "kind": "Royalty",
+  "figure": "7.32 billion yen",
+  "detail": "JASRAC, year to March 2003; about 7 percent of all it collected.",
+  "source_url": "https://k-tai.watch.impress.co.jp/cda/article/news_toppage/14069.html"
+ },
+ {
+  "name": "UK publishers' ringtone income",
+  "year": "2003",
+  "kind": "Royalty",
+  "figure": "$3.6 million",
+  "detail": "Time magazine, against estimated UK sales of $130-165 million.",
+  "source_url": "https://content.time.com/time/quotes/0,26174,678568,00.html"
+ },
+ {
+  "name": "Sony artists' share per ringtone",
+  "year": "2006",
+  "kind": "Royalty",
+  "figure": "8.3 cents",
+  "detail": "As claimed by artists suing Sony, who put the label's take at $1 to $1.50.",
+  "source_url": "https://www.fierce-network.com/wireless/spotlight-sony-s-rev-share-lawsuit-includes-ringtones-now"
+ },
+ {
+  "name": "Sony class action settlement over digital royalties",
+  "year": "2012",
+  "kind": "Royalty",
+  "figure": "$7.95 million",
+  "detail": "Class action settlement; $2.65 million went to lawyers. Covers downloads and ringtones.",
+  "source_url": "https://www.digitalmusicnews.com/2012/03/14/lawyers/"
+ },
+ {
+  "name": "Canadian ringtone tariff",
+  "year": "2006",
+  "kind": "Royalty",
+  "figure": "6% of price, minimum C$0.06",
+  "detail": "Copyright Board of Canada tariff for 2003-2005, collected by SOCAN.",
+  "source_url": "https://decision.tcc-cci.gc.ca/fc-cf/decisions/en/494505/1/document.do"
+ },
+ {
+  "name": "US master ringtones sold per week",
+  "year": "2006-07",
+  "kind": "Sales",
+  "figure": "more than 6.5 million",
+  "detail": "Nielsen Mobile, quoted by The Register in January 2007.",
+  "source_url": "https://www.theregister.com/2007/01/08/steve_gordon_ringtones"
+ },
+ {
+  "name": "First Billboard No. 1 ringtone, one week",
+  "year": "2004",
+  "kind": "Sales",
+  "figure": "97,000",
+  "detail": "\"My Boo,\" reported by the Associated Press.",
+  "source_url": "https://www.sunjournal.com/?p=188878"
+ },
+ {
+  "name": "Best-selling US master ringtone of 2008",
+  "year": "2008",
+  "kind": "Sales",
+  "figure": "2.36 million",
+  "detail": "\"Lollipop,\" Nielsen RingScan.",
+  "source_url": "https://www.stlamerican.com/entertainment/hip-hop-artists-top-ringtone-sales-for-2008/"
+ },
+ {
+  "name": "German ringtone market",
+  "year": "2004",
+  "kind": "Market",
+  "figure": "190 million euros",
+  "detail": "Informa estimate; 17 percent of European sales.",
+  "source_url": "https://www.esato.com/news/candy-shop-hits-sweet-spot-in-germanys-new-ringtone-chart-542"
+ },
+ {
+  "name": "Original-recording ringtone sales, Japan",
+  "year": "2007",
+  "kind": "Market",
+  "figure": "24.9 billion yen",
+  "detail": "Recording Industry Association of Japan; 224 million downloads.",
+  "source_url": "https://www.riaj.or.jp/riaj/pdf/issue/industry/RIAJ2008E.pdf"
+ },
+ {
+  "name": "Typical top price of a US ringtone",
+  "year": "2006",
+  "kind": "Price",
+  "figure": "$2.99",
+  "detail": "Associated Press.",
+  "source_url": "https://www.nbcnews.com/id/wbna13328583"
+ }
+]

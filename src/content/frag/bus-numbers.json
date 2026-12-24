@@ -1,0 +1,106 @@
+[
+ {
+  "name": "US ringtone retail sales",
+  "year": "2006",
+  "kind": "Market",
+  "figure": "$600 million",
+  "detail": "BMI's estimate of the US peak; ringbacks counted separately.",
+  "source_url": "https://www.bmi.com/news/entry/ringback_tones_lead_mobile_music_market_growth_in_08"
+ },
+ {
+  "name": "US ringtone retail sales",
+  "year": "2007",
+  "kind": "Market",
+  "figure": "$550 million",
+  "detail": "BMI estimate, the first yearly fall.",
+  "source_url": "https://www.bmi.com/news/entry/ringback_tones_lead_mobile_music_market_growth_in_08"
+ },
+ {
+  "name": "US ringtone and ringback sales",
+  "year": "2007",
+  "kind": "Market",
+  "figure": "$1.1 billion",
+  "detail": "RIAA data as reported by The Philadelphia Inquirer in 2018. The RIAA's 2007 mobile figure was reported at the time as $879 million.",
+  "source_url": "https://www.inquirer.com/philly/news/musical-ringtones-vibrate-sales-sociology-silence-20180524.html"
+ },
+ {
+  "name": "US ringtone and ringback sales",
+  "year": "2017",
+  "kind": "Market",
+  "figure": "$34.2 million",
+  "detail": "RIAA data as reported by The Philadelphia Inquirer.",
+  "source_url": "https://www.inquirer.com/philly/news/musical-ringtones-vibrate-sales-sociology-silence-20180524.html"
+ },
+ {
+  "name": "US ringtone and ringback sales",
+  "year": "2025",
+  "kind": "Market",
+  "figure": "$4.16 million",
+  "detail": "RIAA, on 2 million units. Wholesale value, so not directly comparable with older retail figures.",
+  "source_url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf"
+ },
+ {
+  "name": "European ringtone sales",
+  "year": "2007",
+  "kind": "Market",
+  "figure": "€691 million",
+  "detail": "Estimate given by EUobserver when the EU's sweep results came out.",
+  "source_url": "https://euobserver.com/92846/eu-cracks-down-on-ringtone-scam-websites/"
+ },
+ {
+  "name": "China, music sold to mobile phones",
+  "year": "2006",
+  "kind": "Market",
+  "figure": "US$703.2 million",
+  "detail": "In-Stat; down more than 8 percent after new rules. Covers mobile music, not ringtones alone.",
+  "source_url": "https://www.itnews.com.au/news/new-rules-hit-china-mobile-music-downloads-81155"
+ },
+ {
+  "name": "Custom ringtone from an iTunes song",
+  "year": "2007",
+  "kind": "Price",
+  "figure": "$0.99",
+  "detail": "Apple's charge on top of the price of the song.",
+  "source_url": "https://www.apple.com/newsroom/2007/09/05Apple-Unveils-the-iTunes-Wi-Fi-Music-Store/"
+ },
+ {
+  "name": "Ready-made song ringtone, iTunes Store",
+  "year": "2025",
+  "kind": "Price",
+  "figure": "$1.29",
+  "detail": "For a 30-second clip, per MacRumors in August 2025.",
+  "source_url": "https://www.macrumors.com/how-to/ios-set-custom-iphone-ringtone/"
+ },
+ {
+  "name": "Misleading ringtone and game ads, Australia",
+  "year": "2012",
+  "kind": "Fine",
+  "figure": "A$375,000",
+  "detail": "Penalties on two companies upheld on appeal.",
+  "source_url": "https://www.accc.gov.au/media-release/full-federal-court-upholds-375000-penalties-against-mobile-premium-service-providers"
+ },
+ {
+  "name": "AT&T third-party charges, US",
+  "year": "2014",
+  "kind": "Fine",
+  "figure": "$105 million",
+  "detail": "Settlement total: $80 million for refunds, $25 million in penalties and fees. Covered ringtones and other subscriptions.",
+  "source_url": "https://www.ftc.gov/news-events/press-releases/2014/10/att-pay-80-million-ftc-consumer-refunds-mobile-cramming-case"
+ },
+ {
+  "name": "Jesta Digital (Jamster), US",
+  "year": "2013",
+  "kind": "Fine",
+  "figure": "$1.2 million",
+  "detail": "Payment to the FTC, with refunds on top.",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2013/08/jesta-digital-settles-ftc-complaint-it-crammed-charges-consumers-mobile-bills-through-scareware"
+ },
+ {
+  "name": "UK ringtone app installs",
+  "year": "2020",
+  "kind": "Users",
+  "figure": "3.7 million",
+  "detail": "Sensor Tower; 4.6 million in 2016.",
+  "source_url": "https://uk.style.yahoo.com/ringtone-downloads-decrease-phones-silent-170102855.html"
+ }
+]

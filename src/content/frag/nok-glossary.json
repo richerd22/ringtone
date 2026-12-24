@@ -1,0 +1,56 @@
+[
+ {
+  "term": "Gran Vals",
+  "definition": "A solo guitar waltz by Francisco Tárrega, dated 1902. Bars 13 to 16 became the Nokia tune.",
+  "section": "nokia",
+  "source_url": "https://classicfm.com/composers/tarrega/nokia-theme-tune-origins"
+ },
+ {
+  "term": "Sound mark",
+  "definition": "A trademark that is a sound. The US entry for the Nokia tune describes its notes in words because no drawing is possible.",
+  "section": "nokia",
+  "source_url": "https://trademark.justia.com/757/43/n-75743899.html"
+ },
+ {
+  "term": "Monophonic",
+  "definition": "Able to play only one note at a time, like the first version of the Nokia tune.",
+  "section": "sound",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "term": "RTTTL",
+  "definition": "RingTone Text Transfer Language, a plain-text way to write a one-note-at-a-time ringtone.",
+  "section": "sound",
+  "source_url": "https://gist.github.com/jlturner/6bffb82d764b7a9aa632"
+ },
+ {
+  "term": "iMelody",
+  "definition": "A melody format for text messages, limited to 128 bytes in the enhanced SMS proposal.",
+  "section": "sound",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf"
+ },
+ {
+  "term": "SMAF",
+  "definition": "Yamaha's compact music format for phone synthesizer chips, one of two that dominated in Japan.",
+  "section": "sound",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ },
+ {
+  "term": "SP-MIDI",
+  "definition": "Scalable Polyphony MIDI. The file ranks its parts so that a simpler phone knows which to keep.",
+  "section": "sound",
+  "source_url": "https://datatracker.ietf.org/doc/html/draft-kosonen-sp-midi-mimetype"
+ },
+ {
+  "term": "Master tone",
+  "definition": "A ringtone cut from the original recording, typically 10 to 30 seconds long. Also called a truetone.",
+  "section": "sound",
+  "source_url": "https://www.rcrwireless.com/?p=23116"
+ },
+ {
+  "term": "Eccentric rotating mass",
+  "definition": "An off-center weight spun by a small motor to make a phone vibrate.",
+  "section": "sound",
+  "source_url": "https://www.designreview.byu.edu/collections/explained-haptic-vibrations-for-phone-notifications"
+ }
+]

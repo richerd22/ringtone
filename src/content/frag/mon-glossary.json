@@ -1,0 +1,56 @@
+[
+ {
+  "term": "Compulsory license",
+  "definition": "A legal right to use a song by following set rules and paying a set rate, without the owner's permission.",
+  "section": "money",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2006-11-01/html/E6-18426.htm"
+ },
+ {
+  "term": "Mechanical royalty",
+  "definition": "The payment owed to a songwriter and publisher when a copy of their song is made. In the US it is 24 cents for a ringtone.",
+  "section": "money",
+  "source_url": "https://docs.regulations.justia.com/entries/2009-01-26/E9-1443.pdf"
+ },
+ {
+  "term": "Performance royalty",
+  "definition": "The payment owed when music is performed in public. A US court ruled in 2009 that a ringing phone does not trigger one for the carrier.",
+  "section": "money",
+  "source_url": "https://www.eff.org/files/filenode/US_v_ASCAP/ascap_v_verizon_order.pdf"
+ },
+ {
+  "term": "Copyright Royalty Board",
+  "definition": "The three-judge US panel that sets music royalty rates when the parties cannot agree.",
+  "section": "money",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/cadc/09-1075/09-1075-1251076-2011-02-28.html"
+ },
+ {
+  "term": "JASRAC",
+  "definition": "The Japanese society that collects royalties for songwriters and publishers.",
+  "section": "money",
+  "source_url": "https://k-tai.watch.impress.co.jp/cda/article/news_toppage/14069.html"
+ },
+ {
+  "term": "SOCAN",
+  "definition": "The Canadian society that collects performance and communication royalties for songwriters and publishers.",
+  "section": "money",
+  "source_url": "https://decision.tcc-cci.gc.ca/fc-cf/decisions/en/494505/1/document.do"
+ },
+ {
+  "term": "Hot Ringtones",
+  "definition": "Billboard's first ringtone chart, a weekly top 20 launched in the issue of November 6, 2004.",
+  "section": "charts",
+  "source_url": "https://m.top40-charts.com/news.php?nid=10646"
+ },
+ {
+  "term": "Master Ringtone award",
+  "definition": "The RIAA's gold and platinum certification for ringtones cut from original recordings: 500,000 downloads for gold, a million for platinum.",
+  "section": "charts",
+  "source_url": "https://hitsdailydouble.com/news&id=278666&title=RIAA-RINGS-UP-NEW-PLATINUM-GOLD-AWARDS"
+ },
+ {
+  "term": "Ringtone rap",
+  "definition": "A mostly dismissive name for mid-2000s hip-hop singles whose short hooks sold heavily as ringtones.",
+  "section": "charts",
+  "source_url": "https://www.xxlmag.com/get-that-money-april-2012-magazine-excerpt/"
+ }
+]

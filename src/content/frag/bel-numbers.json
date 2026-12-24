@@ -1,0 +1,34 @@
+[
+ {
+  "name": "Ringtone code books, one Japanese series",
+  "year": "1999",
+  "kind": "Sales",
+  "figure": "About 3.5 million copies",
+  "detail": "Kids Web Japan. Often repeated as the sales of a single book.",
+  "source_url": "https://web-japan.org/Kidsweb/archives/cool/99-01-03/melody.html"
+ },
+ {
+  "name": "First Japanese ringtone guidebook",
+  "year": "1998",
+  "kind": "Sales",
+  "figure": "1 million copies",
+  "detail": "Takeishi and Lee, Hitotsubashi University, 2003, who say \"reportedly\". Published July 1998; the date of the count isn't given.",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ },
+ {
+  "name": "Calls to a PHS melody service, Japan",
+  "year": "1999",
+  "kind": "Users",
+  "figure": "About 500,000 a month",
+  "detail": "Kids Web Japan, which doesn't name the company.",
+  "source_url": "https://web-japan.org/Kidsweb/archives/cool/99-01-03/melody.html"
+ },
+ {
+  "name": "Pirated ringtones in Hong Kong phone shops",
+  "year": "1998",
+  "kind": "Price",
+  "figure": "Often $10 for 15 seconds",
+  "detail": "A report quoted by Gopinath, which doesn't say which dollar.",
+  "source_url": "https://wggc.yale.edu/sites/default/files/files/gopinath_ringtones_W%26C.pdf"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "date": "2001-09-02",
+  "label": "An audience's phones play a concert",
+  "detail": "Golan Levin's Dialtones is performed in Linz on 200 audience phones, with up to 60 dialed at once.",
+  "source_url": "https://flong.com/archive/storage/experience/telesymphony/index.html",
+  "era": "The boom"
+ },
+ {
+  "date": "2005-12-20",
+  "label": "A fine over the Crazy Frog ads",
+  "detail": "UK regulator ICSTIS fines the billing company mBlox £40,000 and orders refunds for 338 people who complained.",
+  "source_url": "https://www.pinsentmasons.com/out-law/news/crazy-frog-provider-denies-blame-after-40000-fine",
+  "era": "The boom"
+ },
+ {
+  "date": "2006-04-06",
+  "label": "Germany's top court rules on ringtone ads",
+  "detail": "A Bravo Girl ad that gave young readers a per-minute price but not the likely total is ruled unfair competition.",
+  "source_url": "https://www.vzbv.de/urteil/bgh-klingelton-werbung-jugendzeitschrift-ist-wettbewerbswidrig",
+  "era": "The boom"
+ },
+ {
+  "date": "2007-09-05",
+  "label": "iTunes gets a ringtone maker",
+  "detail": "Apple charges 99 cents to turn up to 30 seconds of a song you already bought into an iPhone ringtone.",
+  "source_url": "https://www.apple.com/newsroom/2007/09/05Apple-Unveils-the-iTunes-Wi-Fi-Music-Store/",
+  "era": "The bust"
+ },
+ {
+  "date": "2008-07-17",
+  "label": "EU publishes its ringtone sweep",
+  "detail": "Of 558 ringtone and wallpaper sites checked in June 2008, 466 are flagged for a closer look.",
+  "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_08_516/MEMO_08_516_EN.pdf",
+  "era": "The bust"
+ },
+ {
+  "date": "2012-01-10",
+  "label": "Marimba stops Mahler",
+  "detail": "Alan Gilbert halts the New York Philharmonic in Mahler's Ninth because of an iPhone alarm in the front row.",
+  "source_url": "https://www.cbc.ca/news/entertainment/cellphone-ring-stops-orchestra-performance-1.1274654",
+  "era": "Now"
+ },
+ {
+  "date": "2014-10-08",
+  "label": "AT&T settles for $105 million",
+  "detail": "The US carrier settles over third-party charges on phone bills, ringtone subscriptions among them; $80 million goes to refunds.",
+  "source_url": "https://www.ftc.gov/news-events/press-releases/2014/10/att-pay-80-million-ftc-consumer-refunds-mobile-cramming-case",
+  "era": "The bust"
+ },
+ {
+  "date": "2023-09",
+  "label": "The iPhone's mute switch starts to go",
+  "detail": "The iPhone 15 Pro replaces the ring/silent switch with a button that can do other things too.",
+  "source_url": "https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/",
+  "era": "Now"
+ },
+ {
+  "date": "2025",
+  "label": "Ringtones and ringbacks bring in $4.16 million",
+  "detail": "The RIAA's US figure, at wholesale, on 2 million units.",
+  "source_url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf",
+  "era": "Now"
+ }
+]

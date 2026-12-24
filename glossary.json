@@ -1,0 +1,308 @@
+[
+ {
+  "term": "Cadence",
+  "definition": "The pattern of sound and silence in a tone, given in seconds on and seconds off.",
+  "section": "bell",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "term": "Cai ling",
+  "definition": "The Chinese name for color ring back tones, the caller tunes sold by China Mobile.",
+  "section": "ringback",
+  "source_url": "https://www.chinadaily.com.cn/english/doc/2004-11/17/content_392381.htm"
+ },
+ {
+  "term": "Caller tune",
+  "definition": "A song or recording played to callers in place of the plain ringback tone, chosen by the person being called.",
+  "section": "ringback",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/"
+ },
+ {
+  "term": "Chaku-mero",
+  "definition": "Japan's downloadable ringing melodies, played by the phone's own synthesized sounds.",
+  "section": "boom",
+  "source_url": "https://web-japan.org/trends/business/bus040303.html"
+ },
+ {
+  "term": "Chaku-uta",
+  "definition": "A Japanese ringtone cut from an original recording, launched in 2002.",
+  "section": "boom",
+  "source_url": "https://web-japan.org/trends/business/bus040303.html"
+ },
+ {
+  "term": "Coded ringing",
+  "definition": "Telling homes on a shared line apart by the number and length of rings.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Company-Publications/Lenkurt-Demodulator/60s/Lenkurt-Demodulator-1968-06.pdf"
+ },
+ {
+  "term": "Coloring",
+  "definition": "SK Telecom's caller-tune service, launched in South Korea in 2002.",
+  "section": "ringback",
+  "source_url": "https://news.sktelecom.com/en/1217"
+ },
+ {
+  "term": "Compulsory license",
+  "definition": "A legal right to use a song by following set rules and paying a set rate, without the owner's permission.",
+  "section": "money",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2006-11-01/html/E6-18426.htm"
+ },
+ {
+  "term": "Copyright Royalty Board",
+  "definition": "The three-judge US panel that sets music royalty rates when the parties cannot agree.",
+  "section": "money",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/cadc/09-1075/09-1075-1251076-2011-02-28.html"
+ },
+ {
+  "term": "Cramming",
+  "definition": "Putting charges on a phone bill that the customer did not authorize. Unwanted ringtone subscriptions were a common kind.",
+  "section": "bust",
+  "source_url": "https://www.ftc.gov/news-events/press-releases/2014/10/att-pay-80-million-ftc-consumer-refunds-mobile-cramming-case"
+ },
+ {
+  "term": "Eccentric rotating mass",
+  "definition": "An off-center weight spun by a small motor to make a phone vibrate.",
+  "section": "sound",
+  "source_url": "https://www.designreview.byu.edu/collections/explained-haptic-vibrations-for-phone-notifications"
+ },
+ {
+  "term": "Gran Vals",
+  "definition": "A solo guitar waltz by Francisco Tárrega, dated 1902. Bars 13 to 16 became the Nokia tune.",
+  "section": "nokia",
+  "source_url": "https://classicfm.com/composers/tarrega/nokia-theme-tune-origins"
+ },
+ {
+  "term": "Harmonium",
+  "definition": "Vesa-Matti Paananen's program for composing ringtones and sending them to phones as code.",
+  "section": "boom",
+  "source_url": "https://99percentinvisible.org/episode/all-rings-considered/"
+ },
+ {
+  "term": "Hot Ringtones",
+  "definition": "Billboard's first ringtone chart, a weekly top 20 launched in the issue of November 6, 2004.",
+  "section": "charts",
+  "source_url": "https://m.top40-charts.com/news.php?nid=10646"
+ },
+ {
+  "term": "ICSTIS",
+  "definition": "Britain's regulator of premium-rate phone services in the ringtone years.",
+  "section": "frog",
+  "source_url": "https://www.pinsentmasons.com/out-law/news/regulator-probes-crazy-frog"
+ },
+ {
+  "term": "iMelody",
+  "definition": "A melody format for text messages, limited to 128 bytes in the enhanced SMS proposal.",
+  "section": "sound",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf"
+ },
+ {
+  "term": "Insanity Test",
+  "definition": "A web page that played the moped noise over a picture of a racing car and dared visitors not to laugh.",
+  "section": "frog",
+  "source_url": "https://muse.jhu.edu/books/9780262315081/9780262315081-13.pdf"
+ },
+ {
+  "term": "Jamster",
+  "definition": "The name the German company Jamba used in English-speaking markets.",
+  "section": "frog",
+  "source_url": "https://stereogum.com/2316652/crazy-frog-ringtone-album/columns/sounding-board"
+ },
+ {
+  "term": "JASRAC",
+  "definition": "The Japanese society that collects royalties for songwriters and publishers.",
+  "section": "money",
+  "source_url": "https://k-tai.watch.impress.co.jp/cda/article/news_toppage/14069.html"
+ },
+ {
+  "term": "Magneto",
+  "definition": "A hand-cranked generator in the telephone that made the current to ring the bell at the other end.",
+  "section": "bell",
+  "source_url": "https://www.ndstudies.gov/gr8/node/382"
+ },
+ {
+  "term": "Master Ringtone award",
+  "definition": "The RIAA's gold and platinum certification for ringtones cut from original recordings: 500,000 downloads for gold, a million for platinum.",
+  "section": "charts",
+  "source_url": "https://hitsdailydouble.com/news&id=278666&title=RIAA-RINGS-UP-NEW-PLATINUM-GOLD-AWARDS"
+ },
+ {
+  "term": "Master tone",
+  "definition": "A ringtone cut from the original recording, typically 10 to 30 seconds long. Also called a truetone.",
+  "section": "sound",
+  "source_url": "https://www.rcrwireless.com/?p=23116"
+ },
+ {
+  "term": "Mechanical royalty",
+  "definition": "The payment owed to a songwriter and publisher when a copy of their song is made. In the US it is 24 cents for a ringtone.",
+  "section": "money",
+  "source_url": "https://docs.regulations.justia.com/entries/2009-01-26/E9-1443.pdf"
+ },
+ {
+  "term": "Monophonic",
+  "definition": "Able to play only one note at a time, like the first version of the Nokia tune.",
+  "section": "sound",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "term": "Mosquito",
+  "definition": "A device that emits a pulsing tone of about 17 kHz to drive teenagers away from shops, and the ringtone that teenagers made of the idea.",
+  "section": "public",
+  "source_url": "https://www.npr.org/transcripts/5434687"
+ },
+ {
+  "term": "Over the Horizon",
+  "definition": "The six-note tune Samsung has used as its Galaxy brand sound since 2011.",
+  "section": "defaults",
+  "source_url": "https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound"
+ },
+ {
+  "term": "Performance royalty",
+  "definition": "The payment owed when music is performed in public. A US court ruled in 2009 that a ringing phone does not trigger one for the carrier.",
+  "section": "money",
+  "source_url": "https://www.eff.org/files/filenode/US_v_ASCAP/ascap_v_verizon_order.pdf"
+ },
+ {
+  "term": "Phantom ringing",
+  "definition": "Hearing a phone ring when it hasn't.",
+  "section": "public",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3677878"
+ },
+ {
+  "term": "Phantom vibration",
+  "definition": "Feeling a phone buzz when it hasn't. In a 2010 survey of US hospital staff, 68 percent had felt it.",
+  "section": "public",
+  "source_url": "https://www.bmj.com/content/341/bmj.c6914.long"
+ },
+ {
+  "term": "Polarized ringer",
+  "definition": "The common two-gong telephone bell. An electromagnet swings a clapper one way, then the other, as the current alternates.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Company-Publications/Lenkurt-Demodulator/60s/Lenkurt-Demodulator-1968-06.pdf"
+ },
+ {
+  "term": "Reflection",
+  "definition": "The ringtone introduced as the default on the iPhone X in 2017, played on a marimba over an ambient layer.",
+  "section": "defaults",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ },
+ {
+  "term": "Reverse-billed SMS",
+  "definition": "A text message that charges the person who receives it, the usual way to pay for a ringtone in Britain.",
+  "section": "boom",
+  "source_url": "https://marketinglaw.osborneclarke.com/online-advertising/icstis-gets-to-grips-with-reverse-billed-premium-rate-sms/"
+ },
+ {
+  "term": "Ringback tone",
+  "definition": "The sound a caller hears while waiting for the other person to answer.",
+  "section": "ringback",
+  "source_url": "https://www.rcrwireless.com/20041122/carriers/we-got-the-beat"
+ },
+ {
+  "term": "Ringing tone",
+  "definition": "In ITU usage, the tone that tells a caller the line is connected and the other phone is being signaled.",
+  "section": "bell",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "term": "Ringtone rap",
+  "definition": "A mostly dismissive name for mid-2000s hip-hop singles whose short hooks sold heavily as ringtones.",
+  "section": "charts",
+  "source_url": "https://www.xxlmag.com/get-that-money-april-2012-magazine-excerpt/"
+ },
+ {
+  "term": "RTTTL",
+  "definition": "RingTone Text Transfer Language, a plain-text way to write a one-note-at-a-time ringtone.",
+  "section": "sound",
+  "source_url": "https://gist.github.com/jlturner/6bffb82d764b7a9aa632"
+ },
+ {
+  "term": "Skiza",
+  "definition": "Safaricom's caller-tune platform in Kenya, launched in 2009.",
+  "section": "ringback",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/"
+ },
+ {
+  "term": "Sky Melody",
+  "definition": "J-Phone's service from November 1998: choose a tune by phone, receive it as a short message.",
+  "section": "first",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ },
+ {
+  "term": "SMAF",
+  "definition": "Yamaha's compact music format for phone synthesizer chips, one of two that dominated in Japan.",
+  "section": "sound",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ },
+ {
+  "term": "SOCAN",
+  "definition": "The Canadian society that collects performance and communication royalties for songwriters and publishers.",
+  "section": "money",
+  "source_url": "https://decision.tcc-cci.gc.ca/fc-cf/decisions/en/494505/1/document.do"
+ },
+ {
+  "term": "Sound mark",
+  "definition": "A trademark that is a sound. The US entry for the Nokia tune describes its notes in words because no drawing is possible.",
+  "section": "nokia",
+  "source_url": "https://trademark.justia.com/757/43/n-75743899.html"
+ },
+ {
+  "term": "SP-MIDI",
+  "definition": "Scalable Polyphony MIDI. The file ranks its parts so that a simpler phone knows which to keep.",
+  "section": "sound",
+  "source_url": "https://datatracker.ietf.org/doc/html/draft-kosonen-sp-midi-mimetype"
+ },
+ {
+  "term": "STOP",
+  "definition": "The word texted to a phone-paid service to cancel it. British complaints in 2008 included services that kept charging after getting one.",
+  "section": "bust",
+  "source_url": "https://mobilemarketingmagazine.com/phonepayplus-gets-tough-on-mobile-content-cowboys/"
+ },
+ {
+  "term": "Sweep",
+  "definition": "A coordinated check of websites by consumer authorities in many countries at once. The EU's 2008 sweep covered ringtone sites.",
+  "section": "bust",
+  "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_08_516/MEMO_08_516_EN.pdf"
+ },
+ {
+  "term": "Telesymphony",
+  "definition": "Golan Levin's word for a concert played on the audience's own ringing phones.",
+  "section": "public",
+  "source_url": "https://flong.com/archive/storage/experience/telesymphony/index.html"
+ },
+ {
+  "term": "Thumper",
+  "definition": "Watson's first call signal: a button on the telephone box that made a hammer hit the side of the diaphragm.",
+  "section": "bell",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "term": "Tone ringer",
+  "definition": "A circuit that announces a call with an electronic tone instead of a bell.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1956-03.pdf"
+ },
+ {
+  "term": "Tri-tone",
+  "definition": "The iPhone's original default alert sound, first made in 1998 for a CD-burning program.",
+  "section": "defaults",
+  "source_url": "https://theweek.com/articles/461124/forgotten-origin-story-iphones-tritone-text-message-sound"
+ },
+ {
+  "term": "Video ringback tone",
+  "definition": "A short clip shown on the caller's screen before a call is answered.",
+  "section": "ringback",
+  "source_url": "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2024/06/5G-Case-Study-New-Multimedia-Communication-final.pdf"
+ },
+ {
+  "term": "WAP billing",
+  "definition": "Charging a phone bill directly by reading the number from the device, so the customer never types it in.",
+  "section": "bust",
+  "source_url": "https://www.ftc.gov/news-events/news/press-releases/2013/08/jesta-digital-settles-ftc-complaint-it-crammed-charges-consumers-mobile-bills-through-scareware"
+ },
+ {
+  "term": "Watershed",
+  "definition": "The 9pm line on British television. Ringtone ads featuring the frog were moved behind it in 2005.",
+  "section": "frog",
+  "source_url": "https://www.pinsentmasons.com/out-law/news/crazy-frog-punished-by-advertising-watchdog"
+ }
+]

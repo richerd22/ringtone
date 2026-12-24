@@ -1,0 +1,362 @@
+[
+ {
+  "name": "Argentina",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Australia",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 modulated by 425 or 400 + 425 + 450 or 400 + 450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Austria",
+  "kind": "Ringback",
+  "cadence": "1 s on, 5 s off",
+  "frequency": "420 or 450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Bangladesh",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Belgium",
+  "kind": "Ringback",
+  "cadence": "1 s on, 3 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Brazil",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Canada",
+  "kind": "Ringback",
+  "cadence": "2 s on, 4 s off",
+  "frequency": "440 + 480 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Chile",
+  "kind": "Ringback",
+  "cadence": "1 s on, 3 s off",
+  "frequency": "400 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "China",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Colombia",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4.5 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Egypt",
+  "kind": "Ringback",
+  "cadence": "2 s on, 1 s off",
+  "frequency": "425 modulated by 50 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Finland",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "France",
+  "kind": "Ringback",
+  "cadence": "1.5 s on, 3.5 s off",
+  "frequency": "440 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Germany",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Ghana",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "400 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Greece",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Hong Kong",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 3 s off",
+  "frequency": "440 + 480 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Hungary",
+  "kind": "Ringback",
+  "cadence": "1.25 s on, 3.75 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "India",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 modulated by 25 Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Indonesia",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Ireland",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 + 450 or 425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Israel",
+  "kind": "Ringback",
+  "cadence": "1 s on, 3 s off",
+  "frequency": "400 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Italy",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Japan",
+  "kind": "Ringback",
+  "cadence": "1 s on, 2 s off",
+  "frequency": "400 modulated by (15-20) Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Kenya",
+  "kind": "Ringback",
+  "cadence": "0.67 s on, 3 s off, 1.5 s on, 5 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "South Korea",
+  "kind": "Ringback",
+  "cadence": "1 s on, 2 s off",
+  "frequency": "440 + 480 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Malaysia",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "425 Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Mexico",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "New Zealand",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 + 450 Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Nigeria",
+  "kind": "Ringback",
+  "cadence": "2 s on, 4 s off",
+  "frequency": "400 or 450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Norway",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Pakistan",
+  "kind": "Ringback",
+  "cadence": "1 s on, 2 s off",
+  "frequency": "400 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Peru",
+  "kind": "Ringback",
+  "cadence": "0.15 s on, 0.30 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Philippines",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 + 480 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Poland",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Portugal",
+  "kind": "Ringback",
+  "cadence": "1 s on, 5 s off",
+  "frequency": "425 Hz",
+  "detail": "First of 4 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Russia",
+  "kind": "Ringback",
+  "cadence": "0.8 s on, 3.2 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Singapore",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "425 modulated by 24 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "South Africa",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 modulated by 33 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Spain",
+  "kind": "Ringback",
+  "cadence": "1.5 s on, 3 s off",
+  "frequency": "425 Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Sweden",
+  "kind": "Ringback",
+  "cadence": "1 s on, 5 s off",
+  "frequency": "425 Hz",
+  "detail": "First of 2 ringing tones the list gives for the country.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Switzerland",
+  "kind": "Ringback",
+  "cadence": "1 s on, 4 s off",
+  "frequency": "425 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "Turkey",
+  "kind": "Ringback",
+  "cadence": "2 s on, 4 s off",
+  "frequency": "450 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "United Kingdom",
+  "kind": "Ringback",
+  "cadence": "0.4 s on, 0.2 s off, 0.4 s on, 2 s off",
+  "frequency": "400 + 450 or 400 modulated by 25 or 400 modulated by 16 2/3 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "name": "United States",
+  "kind": "Ringback",
+  "cadence": "2 s on, 4 s off",
+  "frequency": "420 modulated by 40 or 500 modulated by 40 or 440 + 480 Hz",
+  "detail": "ITU list, 1 May 2010.",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ }
+]

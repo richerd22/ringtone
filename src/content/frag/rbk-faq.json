@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is the difference between a ringtone and a ringback tone?",
+  "a": "A ringtone plays on the phone being called. A ringback tone is what the caller hears while waiting for an answer.",
+  "section": "ringback"
+ },
+ {
+  "q": "Which company launched the first ringback tone service?",
+  "a": "SK Telecom in South Korea says its Coloring service, launched in 2002, was the world's first.",
+  "section": "ringback"
+ },
+ {
+  "q": "Do ringback tones still work on Verizon?",
+  "a": "No. Verizon discontinued ringback tones on October 31, 2020.",
+  "section": "ringback"
+ },
+ {
+  "q": "How much do Kenyan artists get from Skiza tunes?",
+  "a": "A 2022 law entitles artists to at least 52 percent of ringback tone revenue, up from 7.5 percent when Skiza launched in 2009.",
+  "section": "ringback"
+ },
+ {
+  "q": "Who composed the iPhone Marimba ringtone?",
+  "a": "Apple has never said. One theory names Gerhard Lengeling, who helped create GarageBand, but it is unconfirmed.",
+  "section": "defaults"
+ },
+ {
+  "q": "What is the default iPhone ringtone called?",
+  "a": "Reflection, which arrived as the default on the iPhone X in 2017. Opening came before it, and Marimba before that.",
+  "section": "defaults"
+ },
+ {
+  "q": "What is the Samsung ringtone called?",
+  "a": "Over the Horizon. It first appeared on the Galaxy S II in 2011 and has been rearranged many times since.",
+  "section": "defaults"
+ },
+ {
+  "q": "Can you change the iPhone's default notification sound?",
+  "a": "Yes, on iOS 17.2 and later, under Settings, Sounds & Haptics, Default Alerts.",
+  "section": "defaults"
+ }
+]

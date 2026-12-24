@@ -1,0 +1,69 @@
+# The Ringtone: who invented it, who got rich and why your phone is on silent
+
+> An independent, cited history of the ringtone: the first phone bells, the first musical ringtones, the Nokia tune, Crazy Frog, what a ringtone paid a songwriter, caller tunes and why the business collapsed.
+
+Independent cited history, 23,895 words, 277 sources, updated December 2026. Independent. Not affiliated with any phone maker, network, label or artist. General information.
+
+## Sections
+- [Why does a phone ring?](https://ringtone.cold.fyi/bell/): The first telephones could not ring at all, so people hit them with a pencil. Thomas Watson tried a hammer, then a buzzer everyone hated, then a hand-cranked bell that stuck around for generations. Whole neighborhoods shared a line and told calls apart by counting long and short rings. The pattern still changes at the border, and engineers were trying to replace the bell with a musical tone by 1956.
+- [What was the first musical ringtone?](https://ringtone.cold.fyi/first/): Phones that played tunes were on sale in Japan in 1996, and by the end of that year you could key in your own. Whole books of button presses were sold to people who wanted a hit song in their pocket. Within about two years networks were sending the tunes for you, and pagers had joined in. Which phone was first depends on whether you mean playing a melody or writing one.
+- [The Nokia tune](https://ringtone.cold.fyi/nokia/): Four bars of a Spanish guitar waltz from 1902 became the default ring on Nokia's phones, starting with the 2110 in 1994. Two Nokia executives picked it, a guitarist from Turku recorded it and got a decent fee plus a phone. The figure everyone quotes, 1.8 billion plays a day, is an estimate with no published working.
+- [How a phone makes a tone](https://ringtone.cold.fyi/sound/): Early mobiles played a tune by switching a buzzer on and off at the right speeds, one note at a time. Then came synthesizer chips that could play up to 40 notes at once, and after them short recordings of the actual song. The data grew from a line of text that fitted in one message to tens of thousands of bytes, and the clip stayed at about 30 seconds.
+- [Three pounds for thirty seconds](https://ringtone.cold.fyi/boom/): In the early 2000s people paid more for a tinny half-minute of a song than for the song itself. The trade began in Finland and Japan in 1998, ran on premium text messages and phone bills, and was worth somewhere between one and three and a half billion dollars by 2003, depending on which consultant had been asked. By 2005 it was being sold on music television by a cartoon chick.
+- [The frog that was a moped](https://ringtone.cold.fyi/frog/): Crazy Frog is a Swedish teenager pretending to be a two-stroke engine. He recorded it for his friends in 1997, an animator gave it a body in 2003, and a German ringtone company gave it a name its creator disliked and more airtime than anyone wanted. In May 2005 it kept Coldplay off the top of the British singles chart, and by December the firm that handled its text messages had been fined.
+- [Who got paid when a phone rang?](https://ringtone.cold.fyi/money/): A ringtone was twenty-odd seconds of music with several people's hands in it: the songwriter's publisher, the record label, the phone company and whoever ran the shop. A simple bleeped tune paid the publisher and left the label out. Once phones could play the real recording the labels came in, and the parties spent the next several years in court over who was owed what. In the United States the songwriting side ended up with 24 cents a ringtone, a number set in 2008.
+- [When ringtones had their own charts](https://ringtone.cold.fyi/charts/): For about ten years a ringtone could be a hit in its own right. Britain got an industry chart in June 2004 and the US got one that November, and by 2006 there were gold and platinum plaques with telephones on them. Hip-hop did better out of it than anybody, and "ringtone rapper" became an insult. The best sellers moved millions of copies at two or three times the price of the full song.
+- [The song the caller hears](https://ringtone.cold.fyi/ringback/): The ringing in your ear when you call someone is a separate sound from the one their phone makes, which means it can be replaced and sold. South Korea's SK Telecom did that in 2002, and within a few years people from Nigeria to India were paying monthly for a song they would never hear themselves. The business faded in some countries. In China it learned to play video.
+- [The bust](https://ringtone.cold.fyi/bust/): Paid ringtones peaked in the United States around 2006 or 2007 and then fell off a cliff. The usual explanations are texting, smartphones and a novelty that wore out. Regulators on several continents were also busy with sellers whose "free" ringtone came with a weekly or monthly bill. Then a lot of people turned the sound off altogether.
+- [The sounds phones ship with](https://ringtone.cold.fyi/defaults/): Most phones ring the way the factory set them, so a few short pieces of music follow everybody around. Samsung will tell you who wrote its tune and how many colleagues voted for it. Apple has never said who wrote Marimba. The people who do this work tend to be sound designers on staff, with an occasional visit from someone famous.
+- [Ringing in public](https://ringtone.cold.fyi/public/): A ringtone in the wrong room can stop an orchestra, a play or a trial. People have answered with fines, jammers, religious rulings and, once, a very good viola solo. Artists and teenagers found better uses for the noise. And plenty of people who have silenced their phones still feel them ring.
+
+## Tools and data
+- Named ringtones and phone sounds, from the Thumper to Reflection: https://ringtone.cold.fyi/tones/ (data https://ringtone.cold.fyi/tones.json)
+- What a ringing phone sounds like in other countries, with audio: https://ringtone.cold.fyi/cadences/ (data https://ringtone.cold.fyi/cadences.json)
+- The ringtone business in numbers: prices, sales, royalties and fines: https://ringtone.cold.fyi/numbers/ (data https://ringtone.cold.fyi/numbers.json)
+- https://ringtone.cold.fyi/sections.json, https://ringtone.cold.fyi/sources.json, https://ringtone.cold.fyi/timeline.json
+- Everything on one page: https://ringtone.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://click.cold.fyi/ - The Click: how music, film and shows keep time
+- https://horn.cold.fyi/ - The Horn: how horns work and what they mean
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

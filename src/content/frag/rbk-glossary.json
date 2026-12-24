@@ -1,0 +1,56 @@
+[
+ {
+  "term": "Ringback tone",
+  "definition": "The sound a caller hears while waiting for the other person to answer.",
+  "section": "ringback",
+  "source_url": "https://www.rcrwireless.com/20041122/carriers/we-got-the-beat"
+ },
+ {
+  "term": "Caller tune",
+  "definition": "A song or recording played to callers in place of the plain ringback tone, chosen by the person being called.",
+  "section": "ringback",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/"
+ },
+ {
+  "term": "Coloring",
+  "definition": "SK Telecom's caller-tune service, launched in South Korea in 2002.",
+  "section": "ringback",
+  "source_url": "https://news.sktelecom.com/en/1217"
+ },
+ {
+  "term": "Cai ling",
+  "definition": "The Chinese name for color ring back tones, the caller tunes sold by China Mobile.",
+  "section": "ringback",
+  "source_url": "https://www.chinadaily.com.cn/english/doc/2004-11/17/content_392381.htm"
+ },
+ {
+  "term": "Skiza",
+  "definition": "Safaricom's caller-tune platform in Kenya, launched in 2009.",
+  "section": "ringback",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/"
+ },
+ {
+  "term": "Video ringback tone",
+  "definition": "A short clip shown on the caller's screen before a call is answered.",
+  "section": "ringback",
+  "source_url": "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2024/06/5G-Case-Study-New-Multimedia-Communication-final.pdf"
+ },
+ {
+  "term": "Tri-tone",
+  "definition": "The iPhone's original default alert sound, first made in 1998 for a CD-burning program.",
+  "section": "defaults",
+  "source_url": "https://theweek.com/articles/461124/forgotten-origin-story-iphones-tritone-text-message-sound"
+ },
+ {
+  "term": "Over the Horizon",
+  "definition": "The six-note tune Samsung has used as its Galaxy brand sound since 2011.",
+  "section": "defaults",
+  "source_url": "https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound"
+ },
+ {
+  "term": "Reflection",
+  "definition": "The ringtone introduced as the default on the iPhone X in 2017, played on a marimba over an ambient layer.",
+  "section": "defaults",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ }
+]

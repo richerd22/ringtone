@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Watson's Thumper",
+  "year": "1870s",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "A hammer hits the telephone's own diaphragm and the thump comes out at the other end.",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "name": "Watson's Buzzer",
+  "year": "1878",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "The year is that of the patent for a spring-and-coil call signal. Watson said the public resented the noise.",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "name": "Magneto call bell",
+  "year": "1878",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "Crank at one end, bell at the other. The year is that of the patent.",
+  "source_url": "https://patents.google.com/patent/US202495"
+ },
+ {
+  "name": "Bell Labs tone ringer",
+  "year": "1956",
+  "kind": "Monophonic",
+  "maker": "Bell Telephone Laboratories",
+  "detail": "A transistorized tone that Popular Electronics likened to a clarinet.",
+  "source_url": "https://www.rfcafe.com/references/popular-electronics/telephones-ring-musical-tones-popular-electronics-april-1956.htm"
+ },
+ {
+  "name": "Morris beeps",
+  "year": "1960",
+  "kind": "Monophonic",
+  "maker": "Bell Telephone Laboratories",
+  "detail": "Four beeps in place of a ring, heard in homes in Morris, Illinois.",
+  "source_url": "https://time.com/archive/6830113/science-goodbye-ring-a-ling/"
+ },
+ {
+  "name": "Arpeggio",
+  "year": "",
+  "kind": "Monophonic",
+  "maker": "Motorola",
+  "detail": "One of eight alerts listed as Pleasing on the Jazz pager. The manual page carries no date.",
+  "source_url": "https://www.manualsdir.com/manuals/118514/motorola-jazz-pager.html?page=13"
+ },
+ {
+  "name": "Take Me Out to the Ballgame",
+  "year": "1990s",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "A preset that, by Gopinath's account, appeared only on phones sold in the United States.",
+  "source_url": "https://wggc.yale.edu/sites/default/files/files/gopinath_ringtones_W%26C.pdf"
+ },
+ {
+  "name": "William Tell overture",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "On the 6100 series, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ },
+ {
+  "name": "Für Elise",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "On the 6100 series, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ },
+ {
+  "name": "Over the Rainbow",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Philips",
+  "detail": "Played by the Myna pager, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ }
+]

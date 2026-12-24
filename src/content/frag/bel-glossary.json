@@ -1,0 +1,56 @@
+[
+ {
+  "term": "Thumper",
+  "definition": "Watson's first call signal: a button on the telephone box that made a hammer hit the side of the diaphragm.",
+  "section": "bell",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "term": "Magneto",
+  "definition": "A hand-cranked generator in the telephone that made the current to ring the bell at the other end.",
+  "section": "bell",
+  "source_url": "https://www.ndstudies.gov/gr8/node/382"
+ },
+ {
+  "term": "Polarized ringer",
+  "definition": "The common two-gong telephone bell. An electromagnet swings a clapper one way, then the other, as the current alternates.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Company-Publications/Lenkurt-Demodulator/60s/Lenkurt-Demodulator-1968-06.pdf"
+ },
+ {
+  "term": "Coded ringing",
+  "definition": "Telling homes on a shared line apart by the number and length of rings.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Company-Publications/Lenkurt-Demodulator/60s/Lenkurt-Demodulator-1968-06.pdf"
+ },
+ {
+  "term": "Cadence",
+  "definition": "The pattern of sound and silence in a tone, given in seconds on and seconds off.",
+  "section": "bell",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "term": "Ringing tone",
+  "definition": "In ITU usage, the tone that tells a caller the line is connected and the other phone is being signaled.",
+  "section": "bell",
+  "source_url": "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.180-2010-PDF-E.pdf"
+ },
+ {
+  "term": "Tone ringer",
+  "definition": "A circuit that announces a call with an electronic tone instead of a bell.",
+  "section": "bell",
+  "source_url": "https://worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1956-03.pdf"
+ },
+ {
+  "term": "Chaku-mero",
+  "definition": "Japanese for a ringing-tone melody, short for chakushin merodi.",
+  "section": "first",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ },
+ {
+  "term": "Sky Melody",
+  "definition": "J-Phone's service from November 1998: choose a tune by phone, receive it as a short message.",
+  "section": "first",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656"
+ }
+]

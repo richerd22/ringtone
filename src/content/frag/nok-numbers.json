@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Daily plays of the Nokia tune",
+  "year": "2009",
+  "kind": "Users",
+  "figure": "1.8 billion a day",
+  "detail": "Repeated by Nokia's blog as an estimate after a Julian Treasure talk. No method given.",
+  "source_url": "https://blogs.windows.com/devices/2009/10/21/sounds-good-to-1-8-billion-people-every-day/"
+ },
+ {
+  "name": "People who never change their ringtone",
+  "year": "2014",
+  "kind": "Users",
+  "figure": "About 10 percent",
+  "detail": "Tapio Hakanen, Nokia's head of sound design. No study cited.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Entries in the Nokia Tune remake contest",
+  "year": "2011",
+  "kind": "Users",
+  "figure": "6,238 from more than 2,800 people",
+  "detail": "Nokia's own count, covering 70 countries.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Price of a Chaku-Uta clip in Japan",
+  "year": "2002",
+  "kind": "Price",
+  "figure": "84 or 105 yen",
+  "detail": "KDDI's launch price including tax, with data charges on top.",
+  "source_url": "https://www.kddi.com/english/corporate/news_release/archive/2002/1118/index2.html"
+ },
+ {
+  "name": "Chaku-Uta downloads",
+  "year": "2004",
+  "kind": "Sales",
+  "figure": "100 million by July 5, 2004",
+  "detail": "KDDI's cumulative count since December 2002.",
+  "source_url": "https://www.kddi.com/english/corporate/news_release/2006/0125/"
+ },
+ {
+  "name": "Chaku-Uta downloads",
+  "year": "2006",
+  "kind": "Sales",
+  "figure": "300 million by January 23, 2006",
+  "detail": "KDDI's cumulative count since December 2002.",
+  "source_url": "https://www.kddi.com/english/corporate/news_release/2006/0125/"
+ }
+]

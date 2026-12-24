@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Marimba",
+  "year": "2007",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Default ringtone of the first iPhone, through iOS 6. The composer has never been named.",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ },
+ {
+  "name": "Opening",
+  "year": "2013",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Replaced Marimba as the iPhone default in iOS 7.",
+  "source_url": "https://9to5mac.com/2017/11/01/iphone-x-exclusive-default-ringtone-reflection/"
+ },
+ {
+  "name": "Reflection",
+  "year": "2017",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Introduced as the iPhone X default. Played on a marimba with an ambient layer behind it.",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ },
+ {
+  "name": "Tri-tone",
+  "year": "1998",
+  "kind": "Default",
+  "maker": "Kelly Jacklin",
+  "detail": "Made to signal a finished CD, later the iPhone's default text tone.",
+  "source_url": "https://theweek.com/articles/461124/forgotten-origin-story-iphones-tritone-text-message-sound"
+ },
+ {
+  "name": "Rebound",
+  "year": "2023",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Replaced Tri-tone as the default alert in iOS 17. Many users disliked it.",
+  "source_url": "https://macrumors.com/how-to/change-iphone-default-notification-sound"
+ },
+ {
+  "name": "Chalet",
+  "year": "2019",
+  "kind": "Recording",
+  "maker": "Flying Lotus",
+  "detail": "An iPhone ringtone whose composer was revealed only in 2024.",
+  "source_url": "https://techradar.com/phones/iphone/two-iphone-ringtones-were-secretly-written-by-grammy-winning-musician-flying-lotus"
+ },
+ {
+  "name": "Daybreak",
+  "year": "2019",
+  "kind": "Recording",
+  "maker": "Flying Lotus",
+  "detail": "Released with iOS 13 alongside Chalet, also uncredited until 2024.",
+  "source_url": "https://techradar.com/phones/iphone/two-iphone-ringtones-were-secretly-written-by-grammy-winning-musician-flying-lotus"
+ },
+ {
+  "name": "Over the Horizon",
+  "year": "2011",
+  "kind": "Default",
+  "maker": "Joong-sam Yun, Samsung",
+  "detail": "Six notes chosen after a survey of about 900 design staff.",
+  "source_url": "https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound"
+ },
+ {
+  "name": "The Big Adventure",
+  "year": "before 2021",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "The original default ringtone on Pixel phones.",
+  "source_url": "https://blog.google/products/pixel/google-pixel-sound-design/"
+ },
+ {
+  "name": "Your New Adventure",
+  "year": "2021",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "Livelier successor to The Big Adventure, about 10 seconds longer.",
+  "source_url": "https://9to5google.com/2021/07/14/new-google-pixel-sounds-ringtone/"
+ },
+ {
+  "name": "Popcorn",
+  "year": "2018",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "Pixel's default notification sound, named by the company's interface writers.",
+  "source_url": "https://design.google/library/google-pixel-sound-design-ux-conor-osullivan"
+ },
+ {
+  "name": "Coloring",
+  "year": "2002",
+  "kind": "Ringback",
+  "maker": "SK Telecom",
+  "detail": "Caller-tune service that opened with about 900 sounds.",
+  "source_url": "https://www.dqchannels.com/dqweek/columns/music-to-operators-ears"
+ },
+ {
+  "name": "Xiao Qiang",
+  "year": "2004",
+  "kind": "Ringback",
+  "maker": "Xiao Le's studio, Beijing",
+  "detail": "A made-for-phones caller tune downloaded more than 70,000 times in Beijing.",
+  "source_url": "https://www.chinadaily.com.cn/english/doc/2004-11/17/content_392381.htm"
+ },
+ {
+  "name": "Samsung whistle",
+  "year": "2010",
+  "kind": "Default",
+  "maker": "Samsung",
+  "detail": "Five chirpy notes. The Guardian dates it to the first Galaxy S.",
+  "source_url": "https://www.inkl.com/news/samsung-s-whistle-ringtone-five-increasingly-annoying-notes"
+ },
+ {
+  "name": "Life's Good",
+  "year": "2013",
+  "kind": "Recording",
+  "maker": "LG and the Vienna Boys' Choir",
+  "detail": "Sung by the choir for the LG G2, one of nine ringtones it recorded.",
+  "source_url": "https://lg.com/global/newsroom/news/corporate/lg-g2-to-feature-music-from-vienna-boys-choir/"
+ }
+]

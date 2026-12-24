@@ -1,0 +1,72 @@
+{
+ "title": "The Ringtone: who invented it, who got rich and why your phone is on silent",
+ "description": "An independent, cited history of the ringtone: the first phone bells, the first musical ringtones, the Nokia tune, Crazy Frog, what a ringtone paid a songwriter, caller tunes and why the business collapsed.",
+ "paths": [
+  {
+   "who": "Had a flip phone",
+   "title": "The good years",
+   "blurb": "The tune, the frog and the charts.",
+   "slugs": [
+    "nokia",
+    "frog",
+    "charts"
+   ]
+  },
+  {
+   "who": "Makes music",
+   "title": "The money",
+   "blurb": "Who got paid, how much and which court said so.",
+   "slugs": [
+    "money",
+    "boom",
+    "ringback"
+   ]
+  },
+  {
+   "who": "Takes things apart",
+   "title": "The works",
+   "blurb": "Bells, buzzers and songs squeezed into a text message.",
+   "slugs": [
+    "bell",
+    "first",
+    "sound"
+   ]
+  },
+  {
+   "who": "Is on silent",
+   "title": "The end",
+   "blurb": "What killed it, and what still goes off in the theater.",
+   "slugs": [
+    "bust",
+    "defaults",
+    "public"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What was the first phone with a custom ringtone?",
+   "a": "Two Japanese phones from 1996 get the credit: the NEC Digital Mova N103 Hyper for changing the preset tune, and the Digital Minimo D319 for entering your own."
+  },
+  {
+   "q": "What song is the Nokia ringtone?",
+   "a": "Bars 13 to 16 of Gran Vals, a solo guitar waltz by Francisco Tárrega dated 1902."
+  },
+  {
+   "q": "What is the Crazy Frog sound?",
+   "a": "It is a Swedish teenager, Daniel Malmedahl, imitating a two-stroke moped engine in 1997."
+  },
+  {
+   "q": "How much does a songwriter get for a ringtone in the US?",
+   "a": "24 cents per ringtone, shared with the publisher. The rate was set in 2008 and was left unchanged for 2023-2027."
+  },
+  {
+   "q": "What is the difference between a ringtone and a ringback tone?",
+   "a": "A ringtone plays on the phone being called. A ringback tone is what the caller hears while waiting for an answer."
+  },
+  {
+   "q": "Which phone stopped the New York Philharmonic?",
+   "a": "An iPhone playing Marimba, in January 2012. It was an alarm rather than a call, on a phone whose owner had set it to silent."
+  }
+ ]
+}

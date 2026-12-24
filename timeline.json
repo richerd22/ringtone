@@ -1,0 +1,394 @@
+[
+ {
+  "date": "1878-01-08",
+  "label": "Watson patents the buzzer-style call",
+  "detail": "A vibrating steel spring and an induction coil send a loud sound down the line. No bell involved.",
+  "source_url": "https://patents.google.com/patent/US199007A/en",
+  "era": "Bells"
+ },
+ {
+  "date": "1878-04-16",
+  "label": "Watson patents the crank-and-bell call",
+  "detail": "US patent 202,495 puts a hand-cranked generator and a polarized bell at each end of a telephone line.",
+  "source_url": "https://patents.google.com/patent/US202495",
+  "era": "Bells"
+ },
+ {
+  "date": "1956",
+  "label": "Bell Labs plans a trial of the tone ringer",
+  "detail": "About 300 customers on 100 lines around Crystal Lake, Illinois, are to try a transistorized musical tone in place of the bell.",
+  "source_url": "https://worldradiohistory.com/Archive-Bell-Laboratories-Record/50s/Bell-Laboratories-Record-1956-03.pdf",
+  "era": "Bells"
+ },
+ {
+  "date": "1960",
+  "label": "Morris, Illinois, gets beeping phones",
+  "detail": "An electronic exchange too weak to ring a bell comes with phones that beep instead.",
+  "source_url": "https://time.com/archive/6830113/science-goodbye-ring-a-ling/",
+  "era": "Bells"
+ },
+ {
+  "date": "1968-10-11",
+  "label": "A pager that shakes",
+  "detail": "Sholly Kagan of Bell & Howell applies for a patent on a paging receiver with an off-center weight on a motor shaft.",
+  "source_url": "https://patents.google.com/patent/US3623064",
+  "era": "Bells"
+ },
+ {
+  "date": "1970-05",
+  "label": "What should a phone ring sound like?",
+  "detail": "Richard Hunt's paper recommends several tones at once between 500 and 4,500 Hz.",
+  "source_url": "https://www.aes.org/e-lib/browse.cfm?elib=1290",
+  "era": "Bells"
+ },
+ {
+  "date": "1986-09-05",
+  "label": "A patent for the wait",
+  "detail": "Neil Sleevi applies to patent playing messages, including advertisements, to callers during the ringing.",
+  "source_url": "https://uspto.report/patent/grant/RE34380",
+  "era": "Bells"
+ },
+ {
+  "date": "1992",
+  "label": "Gran Vals in a Nokia ad",
+  "detail": "Nokia's first TV ad for a mobile phone, the 1011, uses Tárrega's guitar waltz.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "First tones"
+ },
+ {
+  "date": "1994",
+  "label": "The Nokia 2110",
+  "detail": "The first phone with the Nokia tune, played one note at a time.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "First tones"
+ },
+ {
+  "date": "1996",
+  "label": "Phones that play tunes go on sale in Japan",
+  "detail": "Nokia's blog credits the NEC Digital Mova N103 Hyper, then the Digital Minimo D319, which let users put in a melody of their own.",
+  "source_url": "https://blogs.windows.com/devices/2012/05/26/5-things-you-might-not-have-known-about-music-on-mobile/",
+  "era": "First tones"
+ },
+ {
+  "date": "1997",
+  "label": "The moped recording",
+  "detail": "Daniel Malmedahl, 17, of Gothenburg records himself imitating his friends' mopeds.",
+  "source_url": "https://www.irishtimes.com/culture/who-the-hell-is-1.438647",
+  "era": "First tones"
+ },
+ {
+  "date": "1998",
+  "label": "Radiolinja sells ringtones",
+  "detail": "The Finnish operator opens what Time calls the first commercially available ringtone service, in the autumn.",
+  "source_url": "https://content.time.com/time/quotes/0,26174,678568,00.html",
+  "era": "First tones"
+ },
+ {
+  "date": "1998",
+  "label": "A CD-burning chime is recorded",
+  "detail": "Kelly Jacklin makes a sound called 158-marimba for a Mac music player. It later becomes the iPhone's Tri-tone.",
+  "source_url": "https://theweek.com/articles/461124/forgotten-origin-story-iphones-tritone-text-message-sound",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-07",
+  "label": "A guidebook to keying in ringtones",
+  "detail": "The first of its kind in Japan, according to a Hitotsubashi University study, which says it reportedly sold a million copies.",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-07-13",
+  "label": "Time notices singing pagers and phones",
+  "detail": "The magazine lists Nokia 6100-series phones and a Philips pager that play well-known tunes.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/",
+  "era": "First tones"
+ },
+ {
+  "date": "1998-11",
+  "label": "J-Phone starts Sky Melody",
+  "detail": "Japanese subscribers phone an automated line, pick a tune and receive it as a short message.",
+  "source_url": "https://hit-u.repo.nii.ac.jp/records/2051656",
+  "era": "First tones"
+ },
+ {
+  "date": "1999-07",
+  "label": "James Winsoar starts selling ringtones",
+  "detail": "A 23-year-old graduate in Nottingham, England, sells his own ringtones online, one customer at a time.",
+  "source_url": "https://wggc.yale.edu/sites/default/files/files/gopinath_ringtones_W%26C.pdf",
+  "era": "First tones"
+ },
+ {
+  "date": "2000-03-13",
+  "label": "Sounds inside a text message",
+  "detail": "Nokia proposes ten built-in sounds and 128-byte iMelody tunes for enhanced SMS.",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf",
+  "era": "The boom"
+ },
+ {
+  "date": "2000-12-19",
+  "label": "A trademark for 13 notes",
+  "detail": "The United States registers the Nokia tune as a sound mark.",
+  "source_url": "https://trademark.justia.com/757/43/n-75743899.html",
+  "era": "The boom"
+ },
+ {
+  "date": "2001-09-02",
+  "label": "An audience's phones play a concert",
+  "detail": "Golan Levin's Dialtones is performed in Linz on 200 audience phones, with up to 60 dialed at once.",
+  "source_url": "https://flong.com/archive/storage/experience/telesymphony/index.html",
+  "era": "The boom"
+ },
+ {
+  "date": "2001-12",
+  "label": "Scalable Polyphony MIDI",
+  "detail": "A MIDI standard lets composers rank which parts a simpler phone should keep.",
+  "source_url": "https://datatracker.ietf.org/doc/html/draft-kosonen-sp-midi-mimetype",
+  "era": "The boom"
+ },
+ {
+  "date": "2002",
+  "label": "SK Telecom launches Coloring",
+  "detail": "Callers in South Korea start hearing songs instead of ringing. Sources put the launch in March, April or May.",
+  "source_url": "https://archive.techdirt.com/articles/20030822/191232.shtml",
+  "era": "The boom"
+ },
+ {
+  "date": "2002-12-05",
+  "label": "Chaku-Uta",
+  "detail": "KDDI launches clips of real recordings as ringtones in Japan.",
+  "source_url": "https://www.kddi.com/english/corporate/news_release/2006/0125/",
+  "era": "The boom"
+ },
+ {
+  "date": "2003-05",
+  "label": "China Mobile launches cai ling",
+  "detail": "The caller-tune service costs 5 yuan a month plus up to 5 yuan a song.",
+  "source_url": "https://www.chinadaily.com.cn/en/doc/2004-01/20/content_300505.htm",
+  "era": "The boom"
+ },
+ {
+  "date": "2003-10",
+  "label": "The Annoying Thing",
+  "detail": "Erik Wernquist posts his animation of the moped noise.",
+  "source_url": "https://annoyingthing.net/wiki/Erik_Wernquist",
+  "era": "The boom"
+ },
+ {
+  "date": "2004-05-24",
+  "label": "VeriSign agrees to buy Jamba",
+  "detail": "An internet infrastructure firm agrees to pay about $273 million for a Berlin ringtone seller.",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/0001014473/000119312504094134/dex991.htm",
+  "era": "The boom"
+ },
+ {
+  "date": "2004-06",
+  "label": "UK gets an industry ringtone chart",
+  "detail": "KPMG compiles a fortnightly top 20 of ringtone sales, printed in Music Week.",
+  "source_url": "https://digital-lifestyles.info/2004/06/01/coming-soon-ringtone-top-20/",
+  "era": "The boom"
+ },
+ {
+  "date": "2004-11-06",
+  "label": "Billboard launches Hot Ringtones",
+  "detail": "The top 20 debuts with \"My Boo\" by Usher and Alicia Keys at No. 1, on 97,000 sales in the week.",
+  "source_url": "https://www.sunjournal.com/?p=188878",
+  "era": "The boom"
+ },
+ {
+  "date": "2005-05",
+  "label": "Germany gets a ringtone chart",
+  "detail": "50 Cent's \"Candy Shop\" is the first No. 1 on the Deloitte-compiled top 20.",
+  "source_url": "https://www.esato.com/news/candy-shop-hits-sweet-spot-in-germanys-new-ringtone-chart-542",
+  "era": "The boom"
+ },
+ {
+  "date": "2005-05-29",
+  "label": "Crazy Frog beats Coldplay",
+  "detail": "\"Axel F\" enters the UK singles chart at number one, more than 113,000 copies ahead.",
+  "source_url": "https://officialcharts.com/chart-news/number-1-today-in-2005-crazy-frog-beats-coldplay-to-the-top__9493",
+  "era": "The boom"
+ },
+ {
+  "date": "2005-09-21",
+  "label": "Not before 9pm",
+  "detail": "Britain's Advertising Standards Authority restricts Jamster's ringtone ads after 298 complaints.",
+  "source_url": "https://uk.themedialeader.com/?p=35208",
+  "era": "The bust"
+ },
+ {
+  "date": "2005-12-20",
+  "label": "A fine over the Crazy Frog ads",
+  "detail": "UK regulator ICSTIS fines the billing company mBlox £40,000 and orders refunds for 338 people who complained.",
+  "source_url": "https://www.pinsentmasons.com/out-law/news/crazy-frog-provider-denies-blame-after-40000-fine",
+  "era": "The boom"
+ },
+ {
+  "date": "2006-04-06",
+  "label": "Germany's top court rules on ringtone ads",
+  "detail": "A Bravo Girl ad that gave young readers a per-minute price but not the likely total is ruled unfair competition.",
+  "source_url": "https://www.vzbv.de/urteil/bgh-klingelton-werbung-jugendzeitschrift-ist-wettbewerbswidrig",
+  "era": "The boom"
+ },
+ {
+  "date": "2006-06-14",
+  "label": "First gold and platinum ringtones",
+  "detail": "The RIAA certifies 128 master ringtones in one go: 84 gold, 40 platinum, four multi-platinum.",
+  "source_url": "https://hitsdailydouble.com/news&id=278666&title=RIAA-RINGS-UP-NEW-PLATINUM-GOLD-AWARDS",
+  "era": "The boom"
+ },
+ {
+  "date": "2006-09",
+  "label": "News Corporation buys 51% of Jamba",
+  "detail": "VeriSign sells control for $188 million.",
+  "source_url": "https://www.rcrwireless.com/20060918/archived-articles/news-corp-plunks-down-188m-on-jamba-to-expand-off-deck-plans",
+  "era": "The bust"
+ },
+ {
+  "date": "2006-10-16",
+  "label": "US rules on ringtone licenses",
+  "detail": "The Register of Copyrights says most ringtones fall under the compulsory license for songs, so publishers cannot simply refuse.",
+  "source_url": "https://www.govinfo.gov/content/pkg/FR-2006-11-01/html/E6-18426.htm",
+  "era": "The boom"
+ },
+ {
+  "date": "2007",
+  "label": "The first iPhone rings with Marimba",
+  "detail": "It was one of 25 ringtones on the phone. Apple has never named the composer.",
+  "source_url": "https://electronics.howstuffworks.com/composer-origin-iphone-marimba-ringtone.htm",
+  "era": "The bust"
+ },
+ {
+  "date": "2007-09-05",
+  "label": "iTunes gets a ringtone maker",
+  "detail": "Apple charges 99 cents to turn up to 30 seconds of a song you already bought into an iPhone ringtone.",
+  "source_url": "https://www.apple.com/newsroom/2007/09/05Apple-Unveils-the-iTunes-Wi-Fi-Music-Store/",
+  "era": "The bust"
+ },
+ {
+  "date": "2008-07-17",
+  "label": "EU publishes its ringtone sweep",
+  "detail": "Of 558 ringtone and wallpaper sites checked in June 2008, 466 are flagged for a closer look.",
+  "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/memo_08_516/MEMO_08_516_EN.pdf",
+  "era": "The bust"
+ },
+ {
+  "date": "2008-12-18",
+  "label": "German court on composers' consent",
+  "detail": "The Federal Court of Justice says a collecting-society license is enough for ringtones only under contracts dating from 2002 or later.",
+  "source_url": "https://www.tagesspiegel.de/kultur/pop/bundesgericht-erleichtert-verwendung-von-pop-songs-als-klingelton-6546823.html",
+  "era": "The bust"
+ },
+ {
+  "date": "2009-04-27",
+  "label": "India reins in the star key",
+  "detail": "The regulator orders explicit consent before a key press can start a paid caller tune.",
+  "source_url": "https://cms.trai.gov.in/sites/default/files/2024-11/pr27apr09no39.pdf",
+  "era": "The bust"
+ },
+ {
+  "date": "2009-10-14",
+  "label": "A ringing phone is not a concert",
+  "detail": "A New York federal judge rules that Verizon owes no public performance royalties when customers' ringtones play.",
+  "source_url": "https://www.eff.org/files/filenode/US_v_ASCAP/ascap_v_verizon_order.pdf",
+  "era": "The bust"
+ },
+ {
+  "date": "2010-01-29",
+  "label": "Tokyo court backs ringtone cartel ruling",
+  "detail": "Japan's High Court rejects four labels' challenge to a finding that they jointly refused to license ringtones to rivals.",
+  "source_url": "https://internet.watch.impress.co.jp/docs/news/345789.html",
+  "era": "The bust"
+ },
+ {
+  "date": "2010-06-22",
+  "label": "24 cents a ringtone survives appeal",
+  "detail": "A US appeals court upholds the flat royalty set for songwriters and publishers in 2008.",
+  "source_url": "https://law.justia.com/cases/federal/appellate-courts/cadc/09-1075/09-1075-1251076-2011-02-28.html",
+  "era": "The bust"
+ },
+ {
+  "date": "2011",
+  "label": "The Nokia tune goes dubstep",
+  "detail": "6,238 entries arrive for Nokia's remake contest and a dubstep version wins.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "Now"
+ },
+ {
+  "date": "2011",
+  "label": "Samsung introduces Over the Horizon",
+  "detail": "Six notes, tested on about 900 of the company's design staff, debut on the Galaxy S II.",
+  "source_url": "https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound",
+  "era": "Now"
+ },
+ {
+  "date": "2012-01-10",
+  "label": "Marimba stops Mahler",
+  "detail": "Alan Gilbert halts the New York Philharmonic in Mahler's Ninth because of an iPhone alarm in the front row.",
+  "source_url": "https://www.cbc.ca/news/entertainment/cellphone-ring-stops-orchestra-performance-1.1274654",
+  "era": "Now"
+ },
+ {
+  "date": "2014-10-08",
+  "label": "AT&T settles for $105 million",
+  "detail": "The US carrier settles over third-party charges on phone bills, ringtone subscriptions among them; $80 million goes to refunds.",
+  "source_url": "https://www.ftc.gov/news-events/press-releases/2014/10/att-pay-80-million-ftc-consumer-refunds-mobile-cramming-case",
+  "era": "The bust"
+ },
+ {
+  "date": "2017-11-03",
+  "label": "iPhone X arrives with Reflection",
+  "detail": "A new default ringtone, at first exclusive to that phone.",
+  "source_url": "https://9to5mac.com/2017/11/01/iphone-x-exclusive-default-ringtone-reflection/",
+  "era": "Now"
+ },
+ {
+  "date": "2020-10-31",
+  "label": "Verizon ends ringback tones",
+  "detail": "The American carrier closes a service it had started in 2004.",
+  "source_url": "https://foxbusiness.com/technology/verizon-discontinuing-ringback-tones-october-31-playlist",
+  "era": "Now"
+ },
+ {
+  "date": "2021-03-05",
+  "label": "Canada's ringtone royalty fight ends in a win for songwriters",
+  "detail": "The Federal Court refuses phone companies a refund of ringtone royalties and orders withheld ones paid.",
+  "source_url": "https://decision.tcc-cci.gc.ca/fc-cf/decisions/en/494505/1/document.do",
+  "era": "Now"
+ },
+ {
+  "date": "2021-12-10",
+  "label": "The frog returns",
+  "detail": "\"Tricky\" is the first Crazy Frog single in 12 years.",
+  "source_url": "https://www.dazeddigital.com/music/article/55056/1/crazy-frog-claps-back-at-the-haters-after-receiving-death-threats",
+  "era": "Now"
+ },
+ {
+  "date": "2022-04",
+  "label": "Kenya raises the artists' share",
+  "detail": "A copyright amendment gives artists at least 52 percent of ringback revenue.",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/",
+  "era": "Now"
+ },
+ {
+  "date": "2023-09",
+  "label": "The iPhone's mute switch starts to go",
+  "detail": "The iPhone 15 Pro replaces the ring/silent switch with a button that can do other things too.",
+  "source_url": "https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/",
+  "era": "Now"
+ },
+ {
+  "date": "2025",
+  "label": "Ringtones and ringbacks bring in $4.16 million",
+  "detail": "The RIAA's US figure, at wholesale, on 2 million units.",
+  "source_url": "https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf",
+  "era": "Now"
+ },
+ {
+  "date": "2025-11-27",
+  "label": "Canada turns down a ringtone tariff",
+  "detail": "The Copyright Board refuses to approve songwriters' ringtone royalties for 2014 to 2021. SOCAN had already stopped asking.",
+  "source_url": "https://decisions.cb-cda.gc.ca/cb-cda/decisions/en/522379/1/document.do",
+  "era": "Now"
+ }
+]

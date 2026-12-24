@@ -1,0 +1,418 @@
+[
+ {
+  "name": "Watson's Thumper",
+  "year": "1870s",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "A hammer hits the telephone's own diaphragm and the thump comes out at the other end.",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "name": "Watson's Buzzer",
+  "year": "1878",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "The year is that of the patent for a spring-and-coil call signal. Watson said the public resented the noise.",
+  "source_url": "https://gutenberg.org/files/54506/54506-0.txt"
+ },
+ {
+  "name": "Magneto call bell",
+  "year": "1878",
+  "kind": "Bell",
+  "maker": "Thomas A. Watson",
+  "detail": "Crank at one end, bell at the other. The year is that of the patent.",
+  "source_url": "https://patents.google.com/patent/US202495"
+ },
+ {
+  "name": "Bell Labs tone ringer",
+  "year": "1956",
+  "kind": "Monophonic",
+  "maker": "Bell Telephone Laboratories",
+  "detail": "A transistorized tone that Popular Electronics likened to a clarinet.",
+  "source_url": "https://www.rfcafe.com/references/popular-electronics/telephones-ring-musical-tones-popular-electronics-april-1956.htm"
+ },
+ {
+  "name": "Morris beeps",
+  "year": "1960",
+  "kind": "Monophonic",
+  "maker": "Bell Telephone Laboratories",
+  "detail": "Four beeps in place of a ring, heard in homes in Morris, Illinois.",
+  "source_url": "https://time.com/archive/6830113/science-goodbye-ring-a-ling/"
+ },
+ {
+  "name": "Take Me Out to the Ballgame",
+  "year": "1990s",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "A preset that, by Gopinath's account, appeared only on phones sold in the United States.",
+  "source_url": "https://wggc.yale.edu/sites/default/files/files/gopinath_ringtones_W%26C.pdf"
+ },
+ {
+  "name": "Nokia tune",
+  "year": "1994",
+  "kind": "Monophonic",
+  "maker": "Nokia, from Francisco Tárrega",
+  "detail": "13 notes from Gran Vals (1902), first on the Nokia 2110.",
+  "source_url": "https://yle.fi/a/74-20117758"
+ },
+ {
+  "name": "William Tell overture",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "On the 6100 series, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ },
+ {
+  "name": "Für Elise",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "On the 6100 series, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ },
+ {
+  "name": "Over the Rainbow",
+  "year": "1998",
+  "kind": "Monophonic",
+  "maker": "Philips",
+  "detail": "Played by the Myna pager, by Time's report. The year is the report's.",
+  "source_url": "https://time.com/archive/6733143/your-technology-jul-13-1998/"
+ },
+ {
+  "name": "Tri-tone",
+  "year": "1998",
+  "kind": "Default",
+  "maker": "Kelly Jacklin",
+  "detail": "Made to signal a finished CD, later the iPhone's default text tone.",
+  "source_url": "https://theweek.com/articles/461124/forgotten-origin-story-iphones-tritone-text-message-sound"
+ },
+ {
+  "name": "TaDa",
+  "year": "2000",
+  "kind": "Default",
+  "maker": "Nokia proposal to 3GPP",
+  "detail": "One of ten built-in sounds that a text message could trigger by number.",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf"
+ },
+ {
+  "name": "Dialtones ringtones",
+  "year": "2001",
+  "kind": "Monophonic",
+  "maker": "Golan Levin and collaborators",
+  "detail": "More than 100 ringtones written for one concert and sent by text message to the audience's phones.",
+  "source_url": "https://flong.com/archive/storage/experience/telesymphony/index.html"
+ },
+ {
+  "name": "Coloring",
+  "year": "2002",
+  "kind": "Ringback",
+  "maker": "SK Telecom",
+  "detail": "Caller-tune service that opened with about 900 sounds.",
+  "source_url": "https://www.dqchannels.com/dqweek/columns/music-to-operators-ears"
+ },
+ {
+  "name": "Crazy Frog",
+  "year": "2004",
+  "kind": "Novelty",
+  "maker": "Daniel Malmedahl (voice), Erik Wernquist (animation), Jamba",
+  "detail": "A 1997 impression of a two-stroke moped, licensed as a ringtone and advertised worldwide.",
+  "source_url": "https://muse.jhu.edu/books/9780262315081/9780262315081-13.pdf"
+ },
+ {
+  "name": "Super Mario Bros. theme",
+  "year": "2004",
+  "kind": "Novelty",
+  "maker": "Sold by Zingy",
+  "detail": "Fourth on the US distributor Zingy's list of top ringtones in March 2004.",
+  "source_url": "https://www.rollingstone.com/music/music-news/ring-tones-go-ka-ching-254689/"
+ },
+ {
+  "name": "My Boo",
+  "year": "2004",
+  "kind": "Polyphonic",
+  "maker": "Usher and Alicia Keys",
+  "detail": "First No. 1 on Billboard's Hot Ringtones chart, with 97,000 sold in the week.",
+  "source_url": "https://www.sunjournal.com/?p=188878"
+ },
+ {
+  "name": "Halloween theme",
+  "year": "2004",
+  "kind": "Polyphonic",
+  "maker": "John Carpenter",
+  "detail": "The only top-five entry on the first Billboard ringtone chart that wasn't hip-hop.",
+  "source_url": "https://www.sunjournal.com/?p=188878"
+ },
+ {
+  "name": "Nokia tune, piano version",
+  "year": "2004",
+  "kind": "Recording",
+  "maker": "Nokia",
+  "detail": "A recorded piano version used on the Nokia 9500.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Xiao Qiang",
+  "year": "2004",
+  "kind": "Ringback",
+  "maker": "Xiao Le's studio, Beijing",
+  "detail": "A made-for-phones caller tune downloaded more than 70,000 times in Beijing.",
+  "source_url": "https://www.chinadaily.com.cn/english/doc/2004-11/17/content_392381.htm"
+ },
+ {
+  "name": "Crazy Frog - Axel F",
+  "year": "2005",
+  "kind": "Novelty",
+  "maker": "Henning Reith and Reinhard Raith",
+  "detail": "The moped over Harold Faltermeyer's Beverly Hills Cop theme. UK number one for four weeks.",
+  "source_url": "https://officialcharts.com/chart-news/the-crazy-frog-song-axel-f-is-certified-platinum-as-official-charts-reveals-how-many-people-are-listening-to-the-novelty-number-1-in-2017__20685"
+ },
+ {
+  "name": "Candy Shop",
+  "year": "2005",
+  "kind": "Recording",
+  "maker": "50 Cent featuring Olivia",
+  "detail": "No. 1 on Germany's first official ringtone chart, May 2005.",
+  "source_url": "https://www.esato.com/news/candy-shop-hits-sweet-spot-in-germanys-new-ringtone-chart-542"
+ },
+ {
+  "name": "I'm a Hustla",
+  "year": "2005",
+  "kind": "Recording",
+  "maker": "Cassidy / Sony BMG",
+  "detail": "A 25-second clip sold at $2.49 ahead of the album; half a million downloads in four months.",
+  "source_url": "https://money.cnn.com/2005/08/26/technology/techinvestor/tech_biz/index.htm"
+ },
+ {
+  "name": "Timbaland's original ringtones",
+  "year": "2005",
+  "kind": "Novelty",
+  "maker": "Timbaland / Zingy",
+  "detail": "Seven pieces written for phones, averaging about 20 seconds.",
+  "source_url": "https://www.taipeitimes.com/News/feat/archives/2005/07/09/2003262867"
+ },
+ {
+  "name": "Nokia 8800 ringtones",
+  "year": "2005",
+  "kind": "Default",
+  "maker": "Ryuichi Sakamoto",
+  "detail": "Ringtones and alerts commissioned for a luxury phone.",
+  "source_url": "https://www.gsmarena.com/nokia_8800_announced-news-117.php"
+ },
+ {
+  "name": "Mosquito ringtone (Teen Buzz)",
+  "year": "2006",
+  "kind": "Novelty",
+  "maker": "Unknown; official version by Compound Security Systems",
+  "detail": "A very high tone that teenagers could hear in class and most teachers couldn't, inspired by a 17 kHz device for clearing teenagers from shops.",
+  "source_url": "https://www.npr.org/transcripts/5434687"
+ },
+ {
+  "name": "Ridin'",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "Chamillionaire",
+  "detail": "One of the first four multi-platinum ringtones; 3.2 million sold in 2006 by one count.",
+  "source_url": "https://www.houstonpress.com/music/remember-when-ringtone-rap-ruled-the-world-7751438"
+ },
+ {
+  "name": "Laffy Taffy",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "D4L",
+  "detail": "One of the RIAA's first four multi-platinum ringtones, later certified at three million.",
+  "source_url": "https://hitsdailydouble.com/news&id=280451&title=RIAA-EXAMINES-DECADE-END-WINNERS"
+ },
+ {
+  "name": "All I Want for Christmas Is You",
+  "year": "2006",
+  "kind": "Recording",
+  "maker": "Mariah Carey",
+  "detail": "First seasonal ringtone certified by the RIAA; past 1.2 million sold by December 2007.",
+  "source_url": "https://sony.mediaroom.com/2007-12-13-Americas-Cellphones-are-Ringing-with-the-Seasonal-Sounds-of-Holiday-Ringtones-from-Sony-BMG-Music-Entertainments-Commercial-Music-Group"
+ },
+ {
+  "name": "Nokia 8800 Sirocco ringtones",
+  "year": "2006",
+  "kind": "Default",
+  "maker": "Brian Eno",
+  "detail": "Music and ringtones composed for the special edition of the 8800.",
+  "source_url": "https://www.tek.no/nyheter/nyhet/i/0nX2rA/spesialversjon-av-8800-sirocco"
+ },
+ {
+  "name": "LSU fight song ringtone",
+  "year": "2007",
+  "kind": "Novelty",
+  "maker": "Not documented",
+  "detail": "A popular ringtone on the Louisiana State campus. In a lab test it distracted students for longer than an ordinary ring.",
+  "source_url": "https://source.washu.edu/2009/05/cell-phone-ringtones-can-pose-major-distraction-impair-recall/"
+ },
+ {
+  "name": "Super Mario Bros. theme",
+  "year": "2007",
+  "kind": "Polyphonic",
+  "maker": "Koji Kondo",
+  "detail": "Had spent 162 weeks on Billboard's ringtone list by November 2007.",
+  "source_url": "https://www.npr.org/2007/11/27/16665659/what-makes-a-ringtone-popular"
+ },
+ {
+  "name": "The Pink Panther",
+  "year": "2007",
+  "kind": "Polyphonic",
+  "maker": "Henry Mancini",
+  "detail": "More than two years on Billboard's ringtone list by November 2007.",
+  "source_url": "https://www.npr.org/2007/11/27/16665659/what-makes-a-ringtone-popular"
+ },
+ {
+  "name": "Aiuta",
+  "year": "2007",
+  "kind": "Recording",
+  "maker": "GReeeeN",
+  "detail": "Mastertone of the Year at the Japan Gold Disc Awards, with two million downloads certified.",
+  "source_url": "https://www.riaj.or.jp/riaj/pdf/issue/industry/RIAJ2008E.pdf"
+ },
+ {
+  "name": "Marimba",
+  "year": "2007",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Default ringtone of the first iPhone, through iOS 6. The composer has never been named.",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ },
+ {
+  "name": "Lollipop",
+  "year": "2008",
+  "kind": "Recording",
+  "maker": "Lil Wayne featuring Static Major",
+  "detail": "Highest-certified US master ringtone of the 2000s, at five times platinum.",
+  "source_url": "https://hitsdailydouble.com/news&id=280451&title=RIAA-EXAMINES-DECADE-END-WINNERS"
+ },
+ {
+  "name": "Samsung whistle",
+  "year": "2010",
+  "kind": "Default",
+  "maker": "Samsung",
+  "detail": "Five chirpy notes. The Guardian dates it to the first Galaxy S.",
+  "source_url": "https://www.inkl.com/news/samsung-s-whistle-ringtone-five-increasingly-annoying-notes"
+ },
+ {
+  "name": "Nokia tune, marimba version",
+  "year": "2011",
+  "kind": "Default",
+  "maker": "Henry Daw for Nokia",
+  "detail": "A refresh that swapped folk guitar for marimba.",
+  "source_url": "https://www.henrydaw.com/nokia-2"
+ },
+ {
+  "name": "Nokia tune, dubstep edition",
+  "year": "2011",
+  "kind": "Novelty",
+  "maker": "Winner of Nokia's remake contest",
+  "detail": "Chosen from 6,238 entries.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/"
+ },
+ {
+  "name": "Over the Horizon",
+  "year": "2011",
+  "kind": "Default",
+  "maker": "Joong-sam Yun, Samsung",
+  "detail": "Six notes chosen after a survey of about 900 design staff.",
+  "source_url": "https://news.samsung.com/global/over-the-horizon-the-evolution-of-the-samsung-galaxy-brand-sound"
+ },
+ {
+  "name": "Opening",
+  "year": "2013",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Replaced Marimba as the iPhone default in iOS 7.",
+  "source_url": "https://9to5mac.com/2017/11/01/iphone-x-exclusive-default-ringtone-reflection/"
+ },
+ {
+  "name": "Life's Good",
+  "year": "2013",
+  "kind": "Recording",
+  "maker": "LG and the Vienna Boys' Choir",
+  "detail": "Sung by the choir for the LG G2, one of nine ringtones it recorded.",
+  "source_url": "https://lg.com/global/newsroom/news/corporate/lg-g2-to-feature-music-from-vienna-boys-choir/"
+ },
+ {
+  "name": "Reflection",
+  "year": "2017",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Introduced as the iPhone X default. Played on a marimba with an ambient layer behind it.",
+  "source_url": "https://www.20k.org/episodes/the-sound-of-apple-2"
+ },
+ {
+  "name": "Popcorn",
+  "year": "2018",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "Pixel's default notification sound, named by the company's interface writers.",
+  "source_url": "https://design.google/library/google-pixel-sound-design-ux-conor-osullivan"
+ },
+ {
+  "name": "Chalet",
+  "year": "2019",
+  "kind": "Recording",
+  "maker": "Flying Lotus",
+  "detail": "An iPhone ringtone whose composer was revealed only in 2024.",
+  "source_url": "https://techradar.com/phones/iphone/two-iphone-ringtones-were-secretly-written-by-grammy-winning-musician-flying-lotus"
+ },
+ {
+  "name": "Daybreak",
+  "year": "2019",
+  "kind": "Recording",
+  "maker": "Flying Lotus",
+  "detail": "Released with iOS 13 alongside Chalet, also uncredited until 2024.",
+  "source_url": "https://techradar.com/phones/iphone/two-iphone-ringtones-were-secretly-written-by-grammy-winning-musician-flying-lotus"
+ },
+ {
+  "name": "Your New Adventure",
+  "year": "2021",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "Livelier successor to The Big Adventure, about 10 seconds longer.",
+  "source_url": "https://9to5google.com/2021/07/14/new-google-pixel-sounds-ringtone/"
+ },
+ {
+  "name": "Rebound",
+  "year": "2023",
+  "kind": "Default",
+  "maker": "Apple",
+  "detail": "Replaced Tri-tone as the default alert in iOS 17. Many users disliked it.",
+  "source_url": "https://macrumors.com/how-to/change-iphone-default-notification-sound"
+ },
+ {
+  "name": "Arpeggio",
+  "year": "",
+  "kind": "Monophonic",
+  "maker": "Motorola",
+  "detail": "One of eight alerts listed as Pleasing on the Jazz pager. The manual page carries no date.",
+  "source_url": "https://www.manualsdir.com/manuals/118514/motorola-jazz-pager.html?page=13"
+ },
+ {
+  "name": "The Big Adventure",
+  "year": "before 2021",
+  "kind": "Default",
+  "maker": "Google",
+  "detail": "The original default ringtone on Pixel phones.",
+  "source_url": "https://blog.google/products/pixel/google-pixel-sound-design/"
+ },
+ {
+  "name": "Nokia SMS alert in Morse",
+  "year": "by 2000",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "Spells SMS in Morse code. A forum member described decoding it in November 2000.",
+  "source_url": "https://forums.anandtech.com/threads/secret-message-hidden-in-mobile-ring-tones.402397/post-624201"
+ },
+ {
+  "name": "Ascending",
+  "year": "by 2000",
+  "kind": "Monophonic",
+  "maker": "Nokia",
+  "detail": "A message tone that spells CONNECTING PEOPLE in Morse, according to a user who read it off a wave editor.",
+  "source_url": "https://forums.anandtech.com/threads/secret-message-hidden-in-mobile-ring-tones.402397/post-624201"
+ }
+]

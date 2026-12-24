@@ -1,0 +1,65 @@
+[
+ {
+  "date": "1968-10-11",
+  "label": "A pager that shakes",
+  "detail": "Sholly Kagan of Bell & Howell applies for a patent on a paging receiver with an off-center weight on a motor shaft.",
+  "source_url": "https://patents.google.com/patent/US3623064",
+  "era": "Bells"
+ },
+ {
+  "date": "1970-05",
+  "label": "What should a phone ring sound like?",
+  "detail": "Richard Hunt's paper recommends several tones at once between 500 and 4,500 Hz.",
+  "source_url": "https://www.aes.org/e-lib/browse.cfm?elib=1290",
+  "era": "Bells"
+ },
+ {
+  "date": "1992",
+  "label": "Gran Vals in a Nokia ad",
+  "detail": "Nokia's first TV ad for a mobile phone, the 1011, uses Tárrega's guitar waltz.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "First tones"
+ },
+ {
+  "date": "1994",
+  "label": "The Nokia 2110",
+  "detail": "The first phone with the Nokia tune, played one note at a time.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "First tones"
+ },
+ {
+  "date": "2000-03-13",
+  "label": "Sounds inside a text message",
+  "detail": "Nokia proposes ten built-in sounds and 128-byte iMelody tunes for enhanced SMS.",
+  "source_url": "https://3gpp.org/FTP/tsg_t/TSG_T/TSGT_07/Docs/PDFs/TP-000043.pdf",
+  "era": "The boom"
+ },
+ {
+  "date": "2000-12-19",
+  "label": "A trademark for 13 notes",
+  "detail": "The United States registers the Nokia tune as a sound mark.",
+  "source_url": "https://trademark.justia.com/757/43/n-75743899.html",
+  "era": "The boom"
+ },
+ {
+  "date": "2001-12",
+  "label": "Scalable Polyphony MIDI",
+  "detail": "A MIDI standard lets composers rank which parts a simpler phone should keep.",
+  "source_url": "https://datatracker.ietf.org/doc/html/draft-kosonen-sp-midi-mimetype",
+  "era": "The boom"
+ },
+ {
+  "date": "2002-12-05",
+  "label": "Chaku-Uta",
+  "detail": "KDDI launches clips of real recordings as ringtones in Japan.",
+  "source_url": "https://www.kddi.com/english/corporate/news_release/2006/0125/",
+  "era": "The boom"
+ },
+ {
+  "date": "2011",
+  "label": "The Nokia tune goes dubstep",
+  "detail": "6,238 entries arrive for Nokia's remake contest and a dubstep version wins.",
+  "source_url": "https://blogs.windows.com/devices/2014/04/25/nokia-tune-just-ringtone/",
+  "era": "Now"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "q": "What song is the Nokia ringtone?",
+  "a": "Bars 13 to 16 of Gran Vals, a solo guitar waltz by Francisco Tárrega dated 1902.",
+  "section": "nokia"
+ },
+ {
+  "q": "Which phone first had the Nokia tune?",
+  "a": "The Nokia 2110, released in 1994. The waltz had already appeared in a 1992 ad for the Nokia 1011.",
+  "section": "nokia"
+ },
+ {
+  "q": "Did Thomas Dolby write the Nokia tune?",
+  "a": "No. The melody is from a 1902 guitar piece. Dolby's company supplied synthesizer software to Nokia, and he said in 2011 that his team made the first polyphonic version.",
+  "section": "nokia"
+ },
+ {
+  "q": "Is the Nokia SMS sound Morse code?",
+  "a": "Some of the old ones are. The default alert was the letter M, and another spelled out SMS.",
+  "section": "nokia"
+ },
+ {
+  "q": "Was the Nokia tune really played 1.8 billion times a day?",
+  "a": "That is a widely repeated estimate from 2009 with no published method. Figures Nokia gave in 2014 would work out nearer 600 to 700 million.",
+  "section": "nokia"
+ },
+ {
+  "q": "Why are ringtones 30 seconds long?",
+  "a": "Few calls ring for longer. The GSM timer that forwards an unanswered call tops out at 30 seconds, and Apple caps iPhone ringtones made in GarageBand at the same length.",
+  "section": "sound"
+ },
+ {
+  "q": "What does polyphonic mean on a phone?",
+  "a": "The phone can sound several notes at once. Early handsets managed two or three, and later chips reached 40.",
+  "section": "sound"
+ },
+ {
+  "q": "What is an RTTTL file?",
+  "a": "A ringtone written as plain text: a name of up to 10 characters, some default settings and a list of notes.",
+  "section": "sound"
+ },
+ {
+  "q": "What makes a phone vibrate?",
+  "a": "Usually a small motor spinning an off-center weight. Others use a magnet driven back and forth, or a piezo element.",
+  "section": "sound"
+ },
+ {
+  "q": "What frequency is easiest to hear?",
+  "a": "Human hearing is most sensitive at about 3,500 to 4,000 Hz, because the ear canal resonates there.",
+  "section": "sound"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "q": "When did ringtone sales peak?",
+  "a": "In the US, in 2006 by BMI's count ($600 million) or in 2007 by the RIAA's ($1.1 billion, with ringbacks included).",
+  "section": "bust"
+ },
+ {
+  "q": "Do people still buy ringtones?",
+  "a": "A few. The RIAA counted 2 million ringtones and ringbacks in the US in 2025, worth $4.16 million at wholesale.",
+  "section": "bust"
+ },
+ {
+  "q": "Why did my free ringtone cost money?",
+  "a": "Many \"free\" ringtone offers were sign-ups for a subscription billed to the phone, often $9.99 a month in the US. Regulators in several countries acted against the sellers and the phone companies.",
+  "section": "bust"
+ },
+ {
+  "q": "How many people keep their phone on silent?",
+  "a": "In a February 2026 YouGov poll of US adults, 36 percent of those under 30 almost always had it on vibrate or silent, against 9 percent of those 65 and over.",
+  "section": "bust"
+ },
+ {
+  "q": "Can I set my own ringtone on an iPhone without GarageBand?",
+  "a": "Yes, from iOS 26. Share an MP3 or M4A under 30 seconds from the Files app and choose Use as Ringtone.",
+  "section": "bust"
+ },
+ {
+  "q": "Which phone stopped the New York Philharmonic?",
+  "a": "An iPhone playing Marimba, in January 2012. It was an alarm rather than a call, on a phone whose owner had set it to silent.",
+  "section": "public"
+ },
+ {
+  "q": "Is it illegal to let your phone ring in a New York theater?",
+  "a": "Yes. A 2003 city law sets a $50 fine for phone use during a performance, and an audible ring counts. Nineteen months after it passed, the city had no record of a ticket.",
+  "section": "public"
+ },
+ {
+  "q": "Why can't adults hear the Mosquito ringtone?",
+  "a": "It is pitched very high, and people lose their highest hearing as they age. The original Mosquito device ran at about 17 kilohertz.",
+  "section": "public"
+ },
+ {
+  "q": "Is phantom vibration normal?",
+  "a": "It is common. In a 2010 survey of hospital staff in Massachusetts, 68 percent had felt it, and 93 percent of those were bothered little or not at all.",
+  "section": "public"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do old phones go ring-ring?",
+  "a": "Alternating current swings a clapper between two gongs, and equipment at the exchange switches that current on and off. In the UK the pattern on the ITU's list is two short bursts and a two-second gap.",
+  "section": "bell"
+ },
+ {
+  "q": "What voltage rings a telephone?",
+  "a": "A 1980 Mitel patent describes the standard signal as 90 volts at 20 hertz. Bell Labs put an ordinary bell at 85 volts in 1956.",
+  "section": "bell"
+ },
+ {
+  "q": "Who invented the telephone ringer?",
+  "a": "Thomas Watson patented a hand-cranked bell system for telephones in 1878. He said himself that the generator was adapted from an earlier machine.",
+  "section": "bell"
+ },
+ {
+  "q": "How did party lines know whose call it was?",
+  "a": "Each home had its own code of long and short rings. Everyone on the line heard all of them.",
+  "section": "bell"
+ },
+ {
+  "q": "What was the first phone with a custom ringtone?",
+  "a": "Two Japanese phones from 1996 get the credit: the NEC Digital Mova N103 Hyper for changing the preset tune, and the Digital Minimo D319 for entering your own.",
+  "section": "first"
+ },
+ {
+  "q": "Were there really books of ringtones?",
+  "a": "Yes. In Japan they printed the codes to key in, and one series had sold about 3.5 million copies by early 1999.",
+  "section": "first"
+ },
+ {
+  "q": "Could pagers play music?",
+  "a": "Yes. In 1998 Time reported on a Philips pager that played Over the Rainbow, and Motorola's Jazz pager offered eight alerts it called pleasing.",
+  "section": "first"
+ },
+ {
+  "q": "Which Nokia had the ringtone composer?",
+  "a": "The Nokia 3210 let owners write their own tunes and give different ringtones to different contacts.",
+  "section": "first"
+ }
+]

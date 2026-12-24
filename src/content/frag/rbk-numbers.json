@@ -1,0 +1,82 @@
+[
+ {
+  "name": "Caller-tune revenue of Indian operators",
+  "year": "2009-2012",
+  "kind": "Market",
+  "figure": "81.85 billion rupees over three years",
+  "detail": "India's Department of Telecommunications, for three years ending March 2012.",
+  "source_url": "https://www.business-standard.com/article/companies/caller-tunes-earn-rs-8-185-cr-for-telcos-in-3-years-113040400380_1.html"
+ },
+ {
+  "name": "Caller-tune users in India",
+  "year": "2013",
+  "kind": "Users",
+  "figure": "100 million down to 55 million in 18 months",
+  "detail": "Industry insiders quoted by Business Standard.",
+  "source_url": "https://www.business-standard.com/article/companies/caller-tunes-earn-rs-8-185-cr-for-telcos-in-3-years-113040400380_1.html"
+ },
+ {
+  "name": "China Mobile ringback revenue",
+  "year": "2005",
+  "kind": "Market",
+  "figure": "3.42 billion yuan",
+  "detail": "Reported by China Daily, up from 848 million yuan in 2004.",
+  "source_url": "https://global.chinadaily.com.cn/china/2006-05/02/content_582106.htm"
+ },
+ {
+  "name": "China Mobile video ringback users",
+  "year": "2024",
+  "kind": "Users",
+  "figure": "More than 400 million",
+  "detail": "GSMA case study, as of March 2024.",
+  "source_url": "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2024/06/5G-Case-Study-New-Multimedia-Communication-final.pdf"
+ },
+ {
+  "name": "China Mobile video ringback revenue",
+  "year": "2023",
+  "kind": "Market",
+  "figure": "Over US$1.5 billion",
+  "detail": "GSMA case study.",
+  "source_url": "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2024/06/5G-Case-Study-New-Multimedia-Communication-final.pdf"
+ },
+ {
+  "name": "MTN ringback sales",
+  "year": "2016",
+  "kind": "Sales",
+  "figure": "Up to US$80 million a year",
+  "detail": "Reported by CNN Money.",
+  "source_url": "https://money.cnn.com/2016/06/09/news/nigeria-ring-back-tone-musicians"
+ },
+ {
+  "name": "Artists' minimum share of Kenyan ringback revenue",
+  "year": "2022",
+  "kind": "Royalty",
+  "figure": "52%",
+  "detail": "Set by law, up from 7.5% at Skiza's 2009 launch.",
+  "source_url": "https://musicinafrica.net/magazine/kenyan-creators-earn-more-ringback-tones/"
+ },
+ {
+  "name": "Verizon ringback tones at launch",
+  "year": "2004",
+  "kind": "Price",
+  "figure": "US$1 a month plus US$2 per song per year",
+  "detail": "Reported by RCR Wireless News.",
+  "source_url": "https://www.rcrwireless.com/20041122/carriers/we-got-the-beat"
+ },
+ {
+  "name": "SK Telecom Coloring revenue",
+  "year": "2004",
+  "kind": "Market",
+  "figure": "US$8 million a month on average",
+  "detail": "Trade article in DQ Week.",
+  "source_url": "https://www.dqchannels.com/dqweek/columns/music-to-operators-ears"
+ },
+ {
+  "name": "Forecast for the world ringback market",
+  "year": "2008",
+  "kind": "Market",
+  "figure": "US$24 billion",
+  "detail": "A 2004 projection by the research firm Ovum, not a result.",
+  "source_url": "https://www.rcrwireless.com/20041122/carriers/we-got-the-beat"
+ }
+]
