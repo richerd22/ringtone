@@ -169,4 +169,4 @@ p.short{border-radius:0;border:3px solid var(--ink);background:var(--paper)}
 /* dataset tables become cards on a phone */
 @media (max-width:640px){.dc{min-width:0;display:block}.dc thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.dc tbody{display:block}.dc tr{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}.dc tr.hide{display:none}.dc td{display:block;border:0;padding:.15rem 0}.dc td.nm{min-width:0;padding-bottom:.3rem}.dc td:empty{display:none}.dc td[data-l]::before{content:attr(data-l) " ";font:600 .62rem/1.6 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:#a3aebb;margin-right:.45rem}}
 
-@media (pointer:coarse),(max-width:640px){tbody button{min-height:44px;min-width:64px}}
+@media (pointer:coarse),(max-width:640px){.dc .ring{min-height:2.75rem;min-width:4rem}}
