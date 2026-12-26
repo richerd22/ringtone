@@ -1,0 +1,98 @@
+{
+ "name": "The Ringtone",
+ "titles": {
+  "bell": "Why phones ring: the telephone bell and party lines",
+  "boom": "The ringtone boom: how it worked and what it cost",
+  "bust": "Why ringtones died",
+  "charts": "Ringtone charts, platinum ringtones and ringtone rap",
+  "defaults": "Who made the iPhone, Samsung and Android ringtones",
+  "frog": "Crazy Frog: who made it, and what happened",
+  "money": "Who got paid for ringtones",
+  "nokia": "The Nokia tune: the song, the guitarist, the trademark",
+  "public": "When a phone rings at the wrong time",
+  "ringback": "Ringback tones and caller tunes",
+  "sound": "Monophonic, polyphonic, RTTTL: how ringtones were made"
+ },
+ "noticed": [
+  [
+   "Everyone reached for their pocket",
+   "/defaults/#why-does-everyone-keep-the-default-ringtone"
+  ],
+  [
+   "Ring ding ding",
+   "/frog/#who-made-the-crazy-frog-sound"
+  ],
+  [
+   "It's from a guitar waltz",
+   "/nokia/#what-song-is-the-nokia-ringtone-from"
+  ],
+  [
+   "It buzzed. It didn't.",
+   "/public/#why-do-i-feel-my-phone-vibrate-when-it-didn-t"
+  ],
+  [
+   "It cuts off at 30 seconds",
+   "/sound/#why-are-ringtones-30-seconds-long"
+  ],
+  [
+   "My kid hears it and I can't",
+   "/public/#what-is-the-mosquito-ringtone-and-why-can-t-adults-hear-it"
+  ],
+  [
+   "It beeps differently when I call London",
+   "/ringback/#why-does-the-ringing-sound-different-when-you-call-another-country"
+  ],
+  [
+   "The conductor stopped the symphony",
+   "/public/#what-happened-when-a-phone-rang-at-the-new-york-philharmonic"
+  ],
+  [
+   "I was charged every month for a frog",
+   "/bust/#how-did-a-free-ringtone-end-up-costing-money-every-month"
+  ],
+  [
+   "The text beep is Morse code",
+   "/nokia/#is-the-nokia-text-message-sound-morse-code"
+  ],
+  [
+   "Two short rings meant it was for us",
+   "/bell/#what-was-your-ring-on-a-party-line"
+  ],
+  [
+   "They wrote songs for phones",
+   "/charts/#what-was-ringtone-rap"
+  ]
+ ],
+ "headings": {
+  "nokia": {
+   "who-played-the-guitar-on-it": "Who played the guitar on the Nokia tune?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "nokia": [
+   {
+    "at": "what-song-is-the-nokia-ringtone-from",
+    "name": "The Chime",
+    "url": "https://chime.cold.fyi/brands/#where-does-the-nokia-tune-come-from",
+    "text": "Where does the Nokia tune come from?"
+   }
+  ],
+  "ringback": [
+   {
+    "at": "why-does-the-ringing-sound-different-when-you-call-another-country",
+    "name": "The Ringtone",
+    "url": "/bell/#why-do-phones-ring-differently-in-other-countries",
+    "text": "Why do phones ring differently in other countries?"
+   }
+  ],
+  "bell": [
+   {
+    "at": "why-do-phones-ring-differently-in-other-countries",
+    "name": "The Ringtone",
+    "url": "/ringback/#why-does-the-ringing-sound-different-when-you-call-another-country",
+    "text": "Why does the ringing sound different when you call another country?"
+   }
+  ]
+ }
+}
